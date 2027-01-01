@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="ru" font-family="Nunito, sans-serif">
+<rect width="1280" height="720" fill="#FAF9F4"/>
+<text x="64" y="107" fill="#16292E" font-size="46" font-weight="700">Как разделить заявки на выставку</text>
+<path d="M641 301 L366 412" stroke="#448073" stroke-width="4"/>
+<path d="M641 301 L916 412" stroke="#448073" stroke-width="4"/>
+<rect x="479" y="182" width="323" height="119" rx="16" stroke="#28645C" fill="#E4F0EC" stroke-width="2"/>
+<text x="504" y="234" fill="#193429" font-size="31" font-weight="700">Все заявки</text>
+<text x="504" y="274" fill="#304941" font-size="23">Критерий: тип участия</text>
+<rect x="185" y="412" width="363" height="119" rx="16" stroke="#28645C" fill="#E4F0EC" stroke-width="2"/>
+<text x="210" y="464" fill="#193429" font-size="31" font-weight="700">Экспонат</text>
+<text x="210" y="504" fill="#304941" font-size="23">Нужен стенд</text>
+<rect x="736" y="412" width="363" height="119" rx="16" stroke="#28645C" fill="#E4F0EC" stroke-width="2"/>
+<text x="761" y="464" fill="#193429" font-size="31" font-weight="700">Посетитель</text>
+<text x="761" y="504" fill="#304941" font-size="23">Нужен входной билет</text>
+<text x="64" y="647" fill="#334F47" font-size="25">Одна заявка относится к одной ветви. Для другой роли нужна отдельная заявка.</text>
+</svg>

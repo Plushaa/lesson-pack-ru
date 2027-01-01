@@ -1,0 +1,4 @@
+# Core document builder; use Python 3.12. Optional converters have their own dependencies.
+python-docx==1.2.0
+lxml==6.0.2
+reportlab==4.4.10

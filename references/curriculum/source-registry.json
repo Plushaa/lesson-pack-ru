@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ooo-basic",
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_ooo_frp_informatika-7-9_baza.pdf",
+    "path": "sources/2025_ooo_frp_informatika-7-9_baza.pdf",
+    "sha256": "ee4b4518f7cd8903139c109bfe21d0541dc299281b182b6c9f6d0763c5733cd0",
+    "pdf_pages": 66,
+    "retrieved_on": "2026-11-06",
+    "edition_year": 2025
+  },
+  {
+    "id": "ooo-advanced",
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_ooo_frp_informatika-7-9_ugl.pdf",
+    "path": "sources/2025_ooo_frp_informatika-7-9_ugl.pdf",
+    "sha256": "196c1a64852520cab86e20b31be17e9c23c9044f55dcf34126cce06bdd48ee27",
+    "pdf_pages": 51,
+    "retrieved_on": "2026-11-06",
+    "edition_year": 2025
+  },
+  {
+    "id": "soo-basic",
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_informatika_10_11_baz.pdf",
+    "path": "sources/2025_soo_frp_informatika_10_11_baz.pdf",
+    "sha256": "447813cd1c337569c25a36430ecb236c44a210562a98efd23e0c0a0d10b0b3c7",
+    "pdf_pages": 46,
+    "retrieved_on": "2026-11-06",
+    "edition_year": 2025
+  },
+  {
+    "id": "soo-advanced",
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_informatika_10_11_ugl.pdf",
+    "path": "sources/2025_soo_frp_informatika_10_11_ugl.pdf",
+    "sha256": "fb1ad2d869e59c67d609d9a97b4f3242bf05a8b187237705ba4adf771038dbd2",
+    "pdf_pages": 62,
+    "retrieved_on": "2026-11-06",
+    "edition_year": 2025
+  }
+]

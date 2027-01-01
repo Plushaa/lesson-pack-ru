@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="ru-RU" data-pptx-page-role="content" font-family="Arial">
+  <rect x="0" y="0" width="1280" height="720" fill="#FBF8F1" id="paper" data-pptx-role="background" />
+  <g id="folio" data-pptx-bounds="40 15 1195 80">
+    <text x="64" y="57" font-size="25" font-weight="700" fill="#126C66">ПЛАН И МЕРА</text>
+    <text x="350" y="57" font-size="24" font-weight="400" fill="#46615F">04   С МЕСТНОСТИ НА ПЛАН</text>
+    <text x="1120" y="57" font-size="23" font-weight="400" fill="#46615F">04 / 05</text>
+    <line x1="64" y1="84" x2="1216" y2="84" stroke="#B4C4BB" stroke-width="2" />
+  </g>
+  <g id="headline" data-pptx-bounds="40 95 1200 90">
+    <text x="64" y="163" font-size="55" font-weight="700" fill="#172F33">Обратный путь: от метров к плану</text>
+  </g>
+  <g id="main-diagram" data-pptx-bounds="40 185 1205 400">
+    <g id="concept-1">
+      <text x="65" y="236" font-size="38" font-weight="700" fill="#172F33">Навес длиной 9 м</text>
+      <text x="730" y="236" font-size="35" font-weight="700" fill="#126C66">Масштаб 1 : 200</text>
+      <text x="65" y="306" font-size="32" font-weight="400" fill="#46615F">Каждому полному сантиметру плана соответствуют 2 м.</text>
+    </g>
+    <g id="concept-2">
+      <line x1="105" y1="393" x2="1005" y2="393" stroke="#126C66" stroke-width="4" />
+      <line x1="105.0" y1="385" x2="105.0" y2="401" stroke="#126C66" stroke-width="4" />
+      <line x1="205.0" y1="385" x2="205.0" y2="401" stroke="#126C66" stroke-width="4" />
+      <line x1="305.0" y1="385" x2="305.0" y2="401" stroke="#126C66" stroke-width="4" />
+      <line x1="405.0" y1="385" x2="405.0" y2="401" stroke="#126C66" stroke-width="4" />
+      <line x1="505.0" y1="385" x2="505.0" y2="401" stroke="#126C66" stroke-width="4" />
+      <line x1="605.0" y1="385" x2="605.0" y2="401" stroke="#126C66" stroke-width="4" />
+      <line x1="705.0" y1="385" x2="705.0" y2="401" stroke="#126C66" stroke-width="4" />
+      <line x1="805.0" y1="385" x2="805.0" y2="401" stroke="#126C66" stroke-width="4" />
+      <line x1="905.0" y1="385" x2="905.0" y2="401" stroke="#126C66" stroke-width="4" />
+      <line x1="1005.0" y1="385" x2="1005.0" y2="401" stroke="#126C66" stroke-width="4" />
+      <line x1="105" y1="376" x2="105" y2="410" stroke="#172F33" stroke-width="3" />
+      <text x="97" y="458" font-size="27" font-weight="400" fill="#172F33">0</text>
+      <line x1="305" y1="376" x2="305" y2="410" stroke="#172F33" stroke-width="3" />
+      <text x="297" y="458" font-size="27" font-weight="400" fill="#172F33">2</text>
+      <line x1="505" y1="376" x2="505" y2="410" stroke="#172F33" stroke-width="3" />
+      <text x="497" y="458" font-size="27" font-weight="400" fill="#172F33">4</text>
+      <line x1="705" y1="376" x2="705" y2="410" stroke="#172F33" stroke-width="3" />
+      <text x="697" y="458" font-size="27" font-weight="400" fill="#172F33">6</text>
+      <line x1="905" y1="376" x2="905" y2="410" stroke="#172F33" stroke-width="3" />
+      <text x="897" y="458" font-size="27" font-weight="400" fill="#172F33">8</text>
+      <line x1="1005" y1="376" x2="1005" y2="410" stroke="#172F33" stroke-width="3" />
+      <text x="997" y="458" font-size="27" font-weight="400" fill="#172F33">9</text>
+      <text x="1063" y="458" font-size="26" font-weight="400" fill="#46615F">метры</text>
+      <text x="65" y="553" font-size="49" font-weight="700" fill="#AA4934">9 : 2 = 4,5 см</text>
+      <text x="665" y="549" font-size="32" font-weight="400" fill="#126C66">Проверка: 4,5 × 2 = 9 м</text>
+    </g>
+  </g>
+  <g id="takeaway" data-pptx-bounds="40 594 1200 101">
+    <line x1="64" y1="604" x2="1216" y2="604" stroke="#B4C4BB" stroke-width="2" />
+    <text x="64" y="665" font-size="31" font-weight="700" fill="#172F33">Ищем длину на бумаге: делим 9 м на 2 м за каждый сантиметр.</text>
+  </g>
+</svg>

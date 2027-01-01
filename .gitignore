@@ -2,3 +2,9 @@ __pycache__/
 *.py[cod]
 .venv/
 .DS_Store
+
+# Optional local curriculum datasets and user-owned sources
+/references/curriculum/sources/
+/references/curriculum/profiles/
+/references/curriculum/catalog.json
+/build/

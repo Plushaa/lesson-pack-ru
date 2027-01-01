@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="ru" font-family="Nunito, sans-serif">
+<rect width="1280" height="720" fill="#FAF9F4"/>
+<text x="64" y="107" fill="#16292E" font-size="46" font-weight="700">Что изменится после одной строки?</text>
+<path d="M410 337 L467 337" stroke="#448073" stroke-width="4"/>
+<path d="M812 337 L870 337" stroke="#448073" stroke-width="4"/>
+<rect x="65" y="278" width="345" height="119" rx="16" stroke="#28645C" fill="#E4F0EC" stroke-width="2"/>
+<text x="90" y="330" fill="#193429" font-size="31" font-weight="700">До шага</text>
+<text x="90" y="370" fill="#304941" font-size="23">reserved = 4</text>
+<rect x="467" y="278" width="345" height="119" rx="16" stroke="#28645C" fill="#E4F0EC" stroke-width="2"/>
+<text x="492" y="330" fill="#193429" font-size="31" font-weight="700">Действие</text>
+<text x="492" y="370" fill="#304941" font-size="23">reserved += 2</text>
+<rect x="870" y="278" width="345" height="119" rx="16" stroke="#28645C" fill="#E4F0EC" stroke-width="2"/>
+<text x="895" y="330" fill="#193429" font-size="31" font-weight="700">После шага</text>
+<text x="895" y="370" fill="#304941" font-size="23">reserved = 6</text>
+<text x="64" y="647" fill="#334F47" font-size="25">В примере к четырём забронированным местам добавили ещё два.</text>
+</svg>

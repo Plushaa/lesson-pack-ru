@@ -63,6 +63,8 @@ def validate(L,base,draft=False):
  if L.get('series'):validate_series_part(L)
  validate_games(L,base,draft)
  if isinstance(L.get('version'),int) and L['version']>=6:validate_learning_support(L)
+ from curriculum_context import validate_lesson_reference
+ validate_lesson_reference(L)
  validate_teacher_content(L)
  return {'valid':True,'narration':narration_stats(L),'target_minutes':L['duration_minutes'],'nominal_route_minutes':nominal,'sum_of_stage_ranges':[sum(x[0] for x in ranges),sum(x[1] for x in ranges)] if ranges else None,'timing_status':L.get('timing_status','author_estimate'),'slides':len(slides),'phases':len(L['phases']),'tasks':len(tasks),'student_pages':len(L['student_pages']),'test_variants':len(L['tests']),'test_max_points':L['test_max_points'],'homework_tasks':len(L.get('homework',{}).get('tasks',[])),'reserve_tasks':len(L.get('reserve',[])),'lesson_flow':L.get('lesson_flow','historical'),'limitation':'Mechanical consistency only. Timing, difficulty, semantic novelty of homework and balanced content need author review and classroom use.'}
 

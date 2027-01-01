@@ -9,7 +9,7 @@ def run(args,log,env=None):
  log.write_text(p.stdout)
  if p.returncode:raise RuntimeError(f'Command failed ({p.returncode}); see {log}')
 def main():
- p=argparse.ArgumentParser();p.add_argument('--project',required=True);p.add_argument('--out',required=True);p.add_argument('--soffice');p.add_argument('--lesson');p.add_argument('--ppt-master', default=os.environ.get('PPT_MASTER_DIR'));a=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('--project',required=True);p.add_argument('--out',required=True);p.add_argument('--soffice');p.add_argument('--lesson');p.add_argument('--ppt-master', default=os.environ.get('PPT_MASTER_DIR') or (str(ROOT/'vendor/ppt-master') if (ROOT/'vendor/ppt-master/scripts/svg_to_pptx.py').is_file() else None));a=p.parse_args()
  project=Path(a.project).resolve();out=Path(a.out).resolve();val=project/'validation';val.mkdir(exist_ok=True)
  model=Path(a.lesson) if a.lesson else project.parent/'lesson.json'
  if model.is_file():sync_teacher_notes(json.loads(model.read_text()),project)

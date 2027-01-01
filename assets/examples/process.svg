@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="ru" font-family="Nunito, sans-serif">
+<rect width="1280" height="720" fill="#FAF9F4"/>
+<text x="64" y="107" fill="#16292E" font-size="46" font-weight="700">Путь библиотечной заявки</text>
+<path d="M389 346 L478 346" stroke="#448073" stroke-width="4"/>
+<path d="M801 346 L890 346" stroke="#448073" stroke-width="4"/>
+<rect x="66" y="287" width="323" height="119" rx="16" stroke="#28645C" fill="#E4F0EC" stroke-width="2"/>
+<text x="91" y="339" fill="#193429" font-size="31" font-weight="700">01 · Запрос</text>
+<text x="91" y="379" fill="#304941" font-size="23">Укажи название книги</text>
+<rect x="478" y="287" width="323" height="119" rx="16" stroke="#28645C" fill="#E4F0EC" stroke-width="2"/>
+<text x="503" y="339" fill="#193429" font-size="31" font-weight="700">02 · Поиск</text>
+<text x="503" y="379" fill="#304941" font-size="23">Проверь каталог</text>
+<rect x="890" y="287" width="323" height="119" rx="16" stroke="#28645C" fill="#E4F0EC" stroke-width="2"/>
+<text x="915" y="339" fill="#193429" font-size="31" font-weight="700">03 · Ответ</text>
+<text x="915" y="379" fill="#304941" font-size="23">Назови полку или срок</text>
+<text x="64" y="647" fill="#334F47" font-size="25">Стрелки показывают порядок действий, а не зависимость между типами.</text>
+</svg>
