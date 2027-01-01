@@ -1,12 +1,12 @@
 ---
-name: Улучшение / Improvement
-about: Что помешало подготовить или провести урок?
+name: Feature request / Улучшение
+about: Suggest an improvement to teaching or the build workflow / Предложение
 title: ''
 labels: ''
 ---
 
-**Задача учителя / Teaching goal**:
+**Teaching goal / Задача учителя**:
 
-**Чего не хватает в текущем результате / Current limitation**:
+**Current limitation / Чего не хватает**:
 
-**Пример без персональных данных / Anonymous example**:
+**Anonymous example / Пример без персональных данных**:

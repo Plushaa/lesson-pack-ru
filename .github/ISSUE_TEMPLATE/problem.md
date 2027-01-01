@@ -1,16 +1,18 @@
 ---
-name: Ошибка / Problem
-about: Ошибка в данных, сборке или материале урока
+name: Bug report / Ошибка
+about: Report a code, build, or lesson content problem / Ошибка сборки или урока
 title: ''
 labels: ''
 ---
 
 **Версия / Release**:
 
-**Что запустили или открыли / Steps**:
+**Steps / Что запустили или открыли**:
 
-**Что ожидали / Expected**:
+**Expected / Что ожидали**:
 
-**Что получилось / Actual**:
+**Actual / Что получилось**:
+
+Include page, slide, or task number if relevant. Use synthetic data; do not attach personal data, credentials, or third-party textbooks.
 
 Номер страницы, слайда или задания (если применимо). Используйте вымышленные данные; не прикладывайте имена учеников, приватные пути и чужие учебники.

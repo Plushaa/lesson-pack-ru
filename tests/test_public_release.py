@@ -57,6 +57,23 @@ class PublicReleaseTests(unittest.TestCase):
                 for record in slide["student_notes"]:
                     self.assertIn(record, text)
 
+    def test_complete_map_scale_example(self):
+        lesson = model()
+        # This is a deliberately full-length demonstrator, not a generic
+        # minimum imposed on all lessons from users of the toolkit.
+        count = len(lesson["slides"])
+        self.assertGreaterEqual(count, 12)
+        self.assertLessEqual(count, 16)
+        self.assertGreaterEqual(lesson["duration_minutes"], 40)
+        self.assertLessEqual(lesson["duration_minutes"], 45)
+        self.assertEqual(len(list((DEMO / "slides" / "svg_output").glob("*.svg"))), count)
+        self.assertEqual(sum(p["minutes"] for p in lesson["phases"]), lesson["duration_minutes"])
+        self.assertGreaterEqual(len(lesson["tasks"]), 4)
+        self.assertGreaterEqual(len(lesson["homework"]["tasks"]), 1)
+        for letter, questions in lesson["tests"].items():
+            self.assertEqual(sum(q["points"] for q in questions), lesson["test_max_points"])
+            self.assertTrue((DEMO / "Материалы" / f"Тест_вариант_{letter}.pdf").read_bytes().startswith(b"%PDF-"))
+
     def test_editable_deck_and_notes_exist_for_all_slides(self):
         slides = model()["slides"]
         ns = {"p": "http://schemas.openxmlformats.org/presentationml/2006/main",

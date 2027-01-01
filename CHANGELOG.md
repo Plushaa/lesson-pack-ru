@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.1 · Full-length demonstration and bilingual project documentation
+
+* Expanded the original map-scale example into a 14-slide lesson with a 44-minute plan, worked examples, practice, assessment and teacher narration.
+* English is now the primary repository guide; full Russian documentation and the original English entry point are preserved. Added an English guide to the Russian-language lesson and its sources. Teaching-output localization remains a future contribution.
+* Updated CI dependencies to the supported Node 24 actions and added a regression check for the complete example. No change to skill 0.13.1 or teaching schema 7.
+
 ## v0.1.0 · First packaged public release
 
 This tag numbers the **public distribution**, not the teaching schema. The skill remains **0.13.1** and new lesson models use **schema 7**.

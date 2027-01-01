@@ -1,39 +1,28 @@
-<?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="ru-RU" data-pptx-page-role="content" font-family="Arial">
-  <rect x="0" y="0" width="1280" height="720" fill="#FBF8F1" id="paper" data-pptx-role="background" />
-  <g id="folio" data-pptx-bounds="40 15 1195 80">
-    <text x="64" y="57" font-size="25" font-weight="700" fill="#126C66">ПЛАН И МЕРА</text>
-    <text x="350" y="57" font-size="24" font-weight="400" fill="#46615F">03   С ПЛАНА НА МЕСТНОСТЬ</text>
-    <text x="1120" y="57" font-size="23" font-weight="400" fill="#46615F">03 / 05</text>
-    <line x1="64" y1="84" x2="1216" y2="84" stroke="#B4C4BB" stroke-width="2" />
-  </g>
-  <g id="headline" data-pptx-bounds="40 95 1200 90">
-    <text x="64" y="163" font-size="55" font-weight="700" fill="#172F33">По дорожке, а не напрямик</text>
-  </g>
-  <g id="main-diagram" data-pptx-bounds="40 185 1205 400">
-    <g id="concept-1">
-      <text x="64" y="227" font-size="34" font-weight="700" fill="#126C66">Масштаб 1 : 250</text>
-      <line x1="122" y1="495" x2="480" y2="495" stroke="#126C66" stroke-width="9" />
-      <line x1="480" y1="495" x2="480" y2="316" stroke="#126C66" stroke-width="9" />
-      <circle cx="122" cy="495" r="12" fill="#AA4934" />
-      <circle cx="480" cy="495" r="12" fill="#AA4934" />
-      <circle cx="480" cy="316" r="12" fill="#AA4934" />
-      <text x="77" y="552" font-size="26" font-weight="400" fill="#172F33">Ворота</text>
-      <text x="425" y="552" font-size="26" font-weight="400" fill="#172F33">Фонарь</text>
-      <text x="430" y="279" font-size="26" font-weight="400" fill="#172F33">Кран</text>
-      <text x="235" y="472" font-size="30" font-weight="700" fill="#172F33">3,2 см</text>
-    </g>
-    <g id="concept-2">
-      <text x="505" y="409" font-size="30" font-weight="700" fill="#172F33">1,6 см</text>
-      <line x1="677" y1="257" x2="677" y2="548" stroke="#B4C4BB" stroke-width="2" />
-      <text x="719" y="330" font-size="29" font-weight="400" fill="#46615F">Оба участка</text>
-      <text x="719" y="388" font-size="37" font-weight="700" fill="#172F33">3,2 + 1,6 = 4,8 см</text>
-      <text x="719" y="464" font-size="29" font-weight="400" fill="#46615F">Путь на местности</text>
-      <text x="719" y="524" font-size="41" font-weight="700" fill="#AA4934">4,8 × 2,5 = 12 м</text>
-    </g>
-  </g>
-  <g id="takeaway" data-pptx-bounds="40 594 1200 101">
-    <line x1="64" y1="604" x2="1216" y2="604" stroke="#B4C4BB" stroke-width="2" />
-    <text x="64" y="665" font-size="31" font-weight="700" fill="#172F33">Складывай длины вдоль маршрута, не срезай поворот.</text>
-  </g>
+<rect id="paper" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FBF8F1"/>
+<g id="folio" data-pptx-bounds="40 15 1195 80">
+<text x="64" y="57" font-size="25" font-weight="700" fill="#126C66">ПЛАН И МЕРА</text>
+<text x="350" y="57" font-size="24" font-weight="400" fill="#46615F">03   СМЫСЛ ЗАПИСИ</text>
+<text x="1103" y="57" font-size="23" font-weight="400" fill="#46615F">03 / 14</text>
+<line x1="64" y1="84" x2="1216" y2="84" stroke="#B4C4BB" stroke-width="2"/>
+</g>
+<g id="headline" data-pptx-bounds="40 95 1200 87">
+<text x="64" y="163" font-size="49" font-weight="700" fill="#172F33">Читаем запись 1 : n</text>
+</g>
+<g id="main-diagram" data-pptx-bounds="40 183 1200 407">
+<text x="140" y="321" font-size="104" font-weight="700" fill="#126C66">1</text>
+<text x="380" y="321" font-size="88" font-weight="700" fill="#46615F">:</text>
+<text x="583" y="321" font-size="104" font-weight="700" fill="#AA4934">200</text>
+<text x="140" y="380" font-size="30" font-weight="400" fill="#172F33">на плане, см</text>
+<text x="583" y="380" font-size="30" font-weight="400" fill="#172F33">в действительности, см</text>
+<line x1="140" y1="417" x2="284" y2="417" stroke="#126C66" stroke-width="5"/>
+<line x1="583" y1="417" x2="1110" y2="417" stroke="#AA4934" stroke-width="5"/>
+<text x="140" y="497" font-size="32" font-weight="700" fill="#126C66">Одна часть</text>
+<text x="583" y="497" font-size="32" font-weight="700" fill="#AA4934">Двести частей</text>
+<text x="140" y="559" font-size="38" font-weight="700" fill="#172F33">6 × 200 = 1200 см = 12 м</text>
+</g>
+<g id="takeaway" data-pptx-bounds="40 594 1200 101">
+<line x1="64" y1="604" x2="1216" y2="604" stroke="#B4C4BB" stroke-width="2"/>
+<text x="64" y="665" font-size="30" font-weight="700" fill="#172F33">1 : 200 означает 1 см на плане и 200 см в действительности.</text>
+</g>
 </svg>

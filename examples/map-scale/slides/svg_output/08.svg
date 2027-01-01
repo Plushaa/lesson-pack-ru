@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="ru-RU" data-pptx-page-role="content" font-family="Arial">
+<rect id="paper" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FBF8F1"/>
+<g id="folio" data-pptx-bounds="40 15 1195 80">
+<text x="64" y="57" font-size="25" font-weight="700" fill="#126C66">ПЛАН И МЕРА</text>
+<text x="350" y="57" font-size="24" font-weight="400" fill="#46615F">08   ОБРАТНЫЙ ПЕРЕВОД</text>
+<text x="1103" y="57" font-size="23" font-weight="400" fill="#46615F">08 / 14</text>
+<line x1="64" y1="84" x2="1216" y2="84" stroke="#B4C4BB" stroke-width="2"/>
+</g>
+<g id="headline" data-pptx-bounds="40 95 1200 87">
+<text x="64" y="163" font-size="49" font-weight="700" fill="#172F33">Обратно: от метров к плану</text>
+</g>
+<g id="main-diagram" data-pptx-bounds="40 183 1200 407">
+<text x="64" y="233" font-size="38" font-weight="700" fill="#126C66">Навес 9 м · масштаб 1 : 200</text>
+<text x="64" y="294" font-size="32" font-weight="400" fill="#46615F">1 см плана означает 2 м</text>
+<rect x="94" y="349" width="216" height="93" fill="#DDEDE6" stroke="#126C66" stroke-width="2"/>
+<text x="167" y="407" font-size="33" font-weight="700" fill="#126C66">2 м</text>
+<rect x="310" y="349" width="216" height="93" fill="#DDEDE6" stroke="#126C66" stroke-width="2"/>
+<text x="383" y="407" font-size="33" font-weight="700" fill="#126C66">2 м</text>
+<rect x="526" y="349" width="216" height="93" fill="#DDEDE6" stroke="#126C66" stroke-width="2"/>
+<text x="599" y="407" font-size="33" font-weight="700" fill="#126C66">2 м</text>
+<rect x="742" y="349" width="216" height="93" fill="#DDEDE6" stroke="#126C66" stroke-width="2"/>
+<text x="815" y="407" font-size="33" font-weight="700" fill="#126C66">2 м</text>
+<rect x="958" y="349" width="108" height="93" fill="#F1E2CC" stroke="#AA4934" stroke-width="2"/>
+<text x="980" y="407" font-size="33" font-weight="700" fill="#AA4934">1 м</text>
+<text x="94" y="486" font-size="29" font-weight="400" fill="#46615F">Четыре полные группы</text>
+<text x="950" y="486" font-size="29" font-weight="400" fill="#AA4934">½ группы</text>
+<text x="64" y="564" font-size="49" font-weight="700" fill="#126C66">9 : 2 = 4,5 см</text>
+</g>
+<g id="takeaway" data-pptx-bounds="40 594 1200 101">
+<line x1="64" y1="604" x2="1216" y2="604" stroke="#B4C4BB" stroke-width="2"/>
+<text x="64" y="665" font-size="30" font-weight="700" fill="#172F33">Действительную длину делим на число метров за 1 см плана.</text>
+</g>
+</svg>
