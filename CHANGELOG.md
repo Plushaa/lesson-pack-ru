@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.2.0 (local release candidate; not published)
+
+* A strict RU/EN language profile selects built-in PDF/DOCX labels, teacher notes, file paths, test option labels, optional game interface and packaging.
+* Added the complete English map-scale lesson beside the unchanged Russian demonstration. The working engine derives from 0.13.1; schema 7 and default Russian compatibility are retained.
+* English teaching content must be authored in that language, and curriculum alignment remains an explicit source decision. The English release review includes language consistency.
+* Added regression checks for both profiles and the four local game interfaces.
+
 ## v0.1.1 · Full-length demonstration and bilingual project documentation
 
 * Expanded the original map-scale example into a 14-slide lesson with a 44-minute plan, worked examples, practice, assessment and teacher narration.

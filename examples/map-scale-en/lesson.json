@@ -1,0 +1,1033 @@
+{
+  "version": 7,
+  "skill_version": "0.13.1",
+  "topic": "Map scale: from centimetres to metres and back",
+  "subject": "Mathematics",
+  "grade": 6,
+  "duration_minutes": 44,
+  "lesson_flow": "theory_then_workbook",
+  "document_formats": [
+    "pdf"
+  ],
+  "source_mode": "topic_only",
+  "source_sections": [],
+  "source_plan": {
+    "mode": "topic_only",
+    "topic_title_mode": "user_title",
+    "sources": []
+  },
+  "source_notes": "Original numerical examples and schematic drawings were created for this lesson. No textbook pages or real maps were used.",
+  "canonical_terms": [
+    "scale",
+    "plan length",
+    "actual length",
+    "numerical scale"
+  ],
+  "prerequisites": [
+    "1 m = 100 cm; arithmetic with positive decimals."
+  ],
+  "assumptions": [
+    "Read the labelled dimensions on each diagram rather than measuring the screen."
+  ],
+  "goals": [
+    "Read a scale and convert lengths in both directions.",
+    "Work out an unknown scale.",
+    "Choose a scale that fits the available space."
+  ],
+  "teacher_intro": "By the end of the lesson, pupils should be able to read a scale, convert lengths in both directions, work out an unknown scale, and check whether a plan fits. Allow about 18 minutes for the explanation, 17 minutes for individual work and checking, and 9 minutes for the test and handing out homework. Before starting, make sure pupils remember how many centimetres are in a metre. A ruler is not required: the necessary dimensions are labelled.",
+  "outcomes": [
+    {
+      "id": "O1",
+      "section": "Scale",
+      "action": "State how many metres one centimetre on the plan represents."
+    },
+    {
+      "id": "O2",
+      "section": "Scale",
+      "action": "Convert a route length on a plan into metres."
+    },
+    {
+      "id": "O3",
+      "section": "Scale",
+      "action": "Convert an actual length into centimetres on a plan."
+    },
+    {
+      "id": "O4",
+      "section": "Scale",
+      "action": "Work out the numerical scale from two corresponding lengths."
+    },
+    {
+      "id": "O5",
+      "section": "Scale",
+      "action": "Compare scales and choose one that fits the available space."
+    }
+  ],
+  "learning_methods": [
+    {
+      "id": "M1",
+      "source": "this_lesson",
+      "slide_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "action": "Read the scale using matching units and convert to metres per centimetre."
+    },
+    {
+      "id": "M2",
+      "source": "this_lesson",
+      "slide_ids": [
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "action": "Add the lengths of route segments if necessary, then multiply by the metres represented by one centimetre; check the units."
+    },
+    {
+      "id": "M3",
+      "source": "this_lesson",
+      "slide_ids": [
+        "S8",
+        "S9",
+        "S10"
+      ],
+      "action": "Divide the actual length by the metres per centimetre and check with the inverse operation; apply the same method to both sides."
+    },
+    {
+      "id": "M4",
+      "source": "this_lesson",
+      "slide_ids": [
+        "S11",
+        "S14"
+      ],
+      "action": "Work out the scale factor by dividing actual length by plan length after converting both to the same units."
+    },
+    {
+      "id": "M5",
+      "source": "this_lesson",
+      "slide_ids": [
+        "S12",
+        "S13"
+      ],
+      "action": "Calculate plan dimensions, compare them with the available space, and select the largest drawing that fits."
+    }
+  ],
+  "slides": [
+    {
+      "id": "S1",
+      "n": 1,
+      "kind": "theory",
+      "phase_id": "THEORY",
+      "layout": "author_diagram",
+      "title": "One flower bed, two plans",
+      "content": "A 12 m × 4 m flower bed. Plan A: 6 × 2 cm. Plan B: 3 × 1 cm. Both drawings represent the same object; all dimensions have been reduced in proportion.",
+      "task_ids": [],
+      "student_notes": [
+        "Scale connects the size of a drawing to the size of the real object."
+      ],
+      "svg": "slides/svg_output/01.svg"
+    },
+    {
+      "id": "S2",
+      "n": 2,
+      "kind": "theory",
+      "phase_id": "THEORY",
+      "layout": "author_diagram",
+      "title": "Start with matching units",
+      "content": "1 m = 100 cm. 2.5 m = 250 cm. 350 cm = 3.5 m. The same length can be written in metres or centimetres.",
+      "task_ids": [],
+      "student_notes": [
+        "Metres to centimetres: × 100. Centimetres to metres: ÷ 100."
+      ],
+      "svg": "slides/svg_output/02.svg"
+    },
+    {
+      "id": "S3",
+      "n": 3,
+      "kind": "theory",
+      "phase_id": "THEORY",
+      "layout": "author_diagram",
+      "title": "Reading the scale 1 : n",
+      "content": "1 : 200 means 1 cm on the plan represents 200 cm in real life. We say “one to two hundred”. At this scale, 6 cm represents 1200 cm, or 12 m.",
+      "task_ids": [],
+      "student_notes": [
+        "1 : n means 1 cm on the plan represents n cm in real life."
+      ],
+      "svg": "slides/svg_output/03.svg"
+    },
+    {
+      "id": "S4",
+      "n": 4,
+      "kind": "theory",
+      "phase_id": "THEORY",
+      "layout": "author_diagram",
+      "title": "How many metres per centimetre?",
+      "content": "1 : 150 gives 1.5 m per cm; 1 : 250 gives 2.5 m per cm; 1 : 500 gives 5 m per cm. At 1 : 250, two centimetres represent 5 m.",
+      "task_ids": [],
+      "student_notes": [
+        "n ÷ 100 gives the actual metres represented by 1 cm on the plan."
+      ],
+      "svg": "slides/svg_output/04.svg"
+    },
+    {
+      "id": "S5",
+      "n": 5,
+      "kind": "theory",
+      "phase_id": "THEORY",
+      "layout": "author_diagram",
+      "title": "From the plan to real life",
+      "content": "A path measures 2.4 cm on a 1 : 250 plan. First, 250 ÷ 100 = 2.5 m per cm. Then 2.4 × 2.5 = 6 m. Alternatively, 2.4 × 250 = 600 cm = 6 m.",
+      "task_ids": [],
+      "student_notes": [
+        "Actual length (m) = plan length (cm) × (n ÷ 100)."
+      ],
+      "svg": "slides/svg_output/05.svg"
+    },
+    {
+      "id": "S6",
+      "n": 6,
+      "kind": "theory",
+      "phase_id": "THEORY",
+      "layout": "author_diagram",
+      "title": "A route with a turn",
+      "content": "Route: gate to lamppost to tap, 4 cm + 2 cm on a 1 : 150 plan. Total 6 cm; 6 × 1.5 = 9 m. The actual segments are 6 m and 3 m.",
+      "task_ids": [],
+      "student_notes": [
+        "For a route with several segments, add the segment lengths and then convert."
+      ],
+      "svg": "slides/svg_output/06.svg"
+    },
+    {
+      "id": "S7",
+      "n": 7,
+      "kind": "theory",
+      "phase_id": "THEORY",
+      "layout": "author_diagram",
+      "title": "Mind the units",
+      "content": "3 cm at 1 : 400: 3 × 400 = 1200 cm, not 1200 m. Correct answer: 12 m. Quick check: 1 cm represents 4 m.",
+      "task_ids": [],
+      "student_notes": [],
+      "svg": "slides/svg_output/07.svg"
+    },
+    {
+      "id": "S8",
+      "n": 8,
+      "kind": "theory",
+      "phase_id": "THEORY",
+      "layout": "author_diagram",
+      "title": "From real life back to the plan",
+      "content": "A shelter is 9 m long. At 1 : 200, 1 cm represents 2 m. Four full groups of 2 m and one remaining metre give 4.5 cm on paper.",
+      "task_ids": [],
+      "student_notes": [
+        "Plan length (cm) = actual length (m) ÷ (n ÷ 100)."
+      ],
+      "svg": "slides/svg_output/08.svg"
+    },
+    {
+      "id": "S9",
+      "n": 9,
+      "kind": "theory",
+      "phase_id": "THEORY",
+      "layout": "author_diagram",
+      "title": "Check with the inverse operation",
+      "content": "A greenhouse is 7.5 m long; the scale is 1 : 250. 7.5 ÷ 2.5 = 3 cm. Check: 3 × 2.5 = 7.5 m. Multiplying 7.5 by 2.5 does not give the plan length.",
+      "task_ids": [],
+      "student_notes": [],
+      "svg": "slides/svg_output/09.svg"
+    },
+    {
+      "id": "S10",
+      "n": 10,
+      "kind": "theory",
+      "phase_id": "THEORY",
+      "layout": "author_diagram",
+      "title": "A rectangle has two dimensions",
+      "content": "An 8 × 3 m pavilion: 8 × 3 cm at 1 : 100; 4 × 1.5 cm at 1 : 200. Use the same scale for length and width.",
+      "task_ids": [],
+      "student_notes": [
+        "When drawing a plan, use the same scale for every side."
+      ],
+      "svg": "slides/svg_output/10.svg"
+    },
+    {
+      "id": "S11",
+      "n": 11,
+      "kind": "theory",
+      "phase_id": "THEORY",
+      "layout": "author_diagram",
+      "title": "Work out a missing scale",
+      "content": "A 4 cm line represents 18 m. Convert 18 m to 1800 cm; 1800 ÷ 4 = 450. The scale is 1 : 450.",
+      "task_ids": [],
+      "student_notes": [
+        "If the scale is unknown: n = actual length (cm) ÷ plan length (cm)."
+      ],
+      "svg": "slides/svg_output/11.svg"
+    },
+    {
+      "id": "S12",
+      "n": 12,
+      "kind": "theory",
+      "phase_id": "THEORY",
+      "layout": "author_diagram",
+      "title": "Larger denominator, shorter line",
+      "content": "The same 12 m length measures 12 cm at 1 : 100, 6 cm at 1 : 200, and 3 cm at 1 : 400. The scale 1 : 100 produces a larger drawing than 1 : 400.",
+      "task_ids": [],
+      "student_notes": [
+        "For the same actual length, a larger n in 1 : n makes a smaller drawing."
+      ],
+      "svg": "slides/svg_output/12.svg"
+    },
+    {
+      "id": "S13",
+      "n": 13,
+      "kind": "theory",
+      "phase_id": "THEORY",
+      "layout": "author_diagram",
+      "title": "Will the whole plan fit?",
+      "content": "A 16 × 12 m plot; available space 7 × 6 cm. At 1 : 200, the plan is 8 × 6 cm and does not fit. At 1 : 250, it is 6.4 × 4.8 cm and fits.",
+      "task_ids": [],
+      "student_notes": [
+        "Check both dimensions: neither can exceed the available space."
+      ],
+      "svg": "slides/svg_output/13.svg"
+    },
+    {
+      "id": "S14",
+      "n": 14,
+      "kind": "theory",
+      "phase_id": "THEORY",
+      "layout": "author_diagram",
+      "title": "Three questions, three methods",
+      "content": "Plan length of 2 cm at 1 : 300: actual length is 6 m. 6 m at 1 : 300: plan length is 2 cm. 2 cm on the plan and 6 m in real life: 600 ÷ 2 = 300, so the scale is 1 : 300.",
+      "task_ids": [],
+      "student_notes": [],
+      "svg": "slides/svg_output/14.svg"
+    }
+  ],
+  "phases": [
+    {
+      "id": "THEORY",
+      "title": "Scale and units of length",
+      "kind": "theory",
+      "minutes": 18,
+      "duration_estimate": [
+        17,
+        20
+      ],
+      "estimate_basis": "14 connected diagrams: converting units, three types of scale problem, route length, inverse checks, and comparing plans. Includes brief notes and targeted oral questions.",
+      "slide_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14"
+      ],
+      "task_ids": [],
+      "steps": [
+        {
+          "slide_ids": [
+            "S1"
+          ],
+          "cue": "Point to pairs of corresponding sides on the two drawings.",
+          "on_screen": "A 12 m × 4 m flower bed. Plan A: 6 × 2 cm. Plan B: 3 × 1 cm. Both drawings represent the same object; all dimensions have been reduced in proportion.",
+          "say": "Both drawings show the same flower bed, which is 12 m long and 4 m wide. Plan A measures 6 by 2 cm. Plan B measures 3 by 1 cm. Every side has changed by the same factor, so the plans use different scales but preserve the shape. Read the dimensions shown, not the size of the picture on the screen.",
+          "expanded_say": "Imagine drawing a plan for a flower bed in the school garden. A piece of paper cannot show its full twelve-metre length, so we need to reduce the dimensions. In Plan A the flower bed measures six by two centimetres. In Plan B the corresponding sides measure three by one centimetre. The actual flower bed has not moved or changed shape. The second drawing is half as long and half as wide. Both plans can be correct if every distance on each plan is reduced by the same factor. These pictures are schematic: use the labelled dimensions instead of measuring the screen.",
+          "task_ids": [],
+          "qa": [
+            {
+              "question": "What stays the same when we switch to Plan B?",
+              "expected": "The actual dimensions and shape of the flower bed."
+            }
+          ]
+        },
+        {
+          "slide_ids": [
+            "S2"
+          ],
+          "cue": "Point to the arrows showing each direction of conversion.",
+          "on_screen": "1 m = 100 cm. 2.5 m = 250 cm. 350 cm = 3.5 m. The same length can be written in metres or centimetres.",
+          "say": "There are exactly 100 centimetres in a metre. Multiply by 100 to convert metres to centimetres and divide by 100 to convert centimetres to metres. For example, 2.5 m = 250 cm and 350 cm = 3.5 m.",
+          "expanded_say": "Before comparing lengths as a ratio, we must express them in the same unit. One metre contains one hundred centimetres. Two and a half metres contain two hundred centimetres plus fifty, making two hundred and fifty centimetres. Conversely, three hundred and fifty centimetres contains three whole metres and half a metre. When we change centimetres to metres, the number gets smaller but the length stays the same. If a length on paper is six centimetres and the actual length is twelve metres, we cannot simply write a ratio of six to twelve. First, the units must match.",
+          "task_ids": [],
+          "qa": [
+            {
+              "question": "How many centimetres are in 0.7 m?",
+              "expected": "70 cm."
+            }
+          ]
+        },
+        {
+          "slide_ids": [
+            "S3"
+          ],
+          "cue": "Point to both parts of the scale 1 : 200.",
+          "on_screen": "1 : 200 means 1 cm on the plan represents 200 cm in real life. We say “one to two hundred”. At this scale, 6 cm represents 1200 cm, or 12 m.",
+          "say": "A numerical scale is the ratio of plan length to actual length, using the same units. A scale of 1 : 200 means 1 cm on paper represents 200 cm in real life. That means 6 cm represents 1200 cm, or 12 m.",
+          "expanded_say": "A numerical scale for a reduced drawing is one to a number greater than one. The one on the left represents one unit on the plan. The number on the right tells us how many of those same units correspond to it in real life. At one to two hundred, each centimetre represents two hundred actual centimetres. For Plan A, six centimetres of plan length gives six lots of two hundred, or twelve hundred centimetres: twelve metres. The number on the right is not a number of metres when the left is in centimetres. A scale describes a relationship rather than telling us whether to multiply or divide.",
+          "task_ids": [],
+          "qa": [
+            {
+              "question": "At a scale of 1 : 80, how many actual centimetres does 1 cm on the plan represent?",
+              "expected": "80 cm."
+            }
+          ]
+        },
+        {
+          "slide_ids": [
+            "S4"
+          ],
+          "cue": "Compare the three conversions, then point to the scale bar.",
+          "on_screen": "1 : 150 gives 1.5 m per cm; 1 : 250 gives 2.5 m per cm; 1 : 500 gives 5 m per cm. At 1 : 250, two centimetres represent 5 m.",
+          "say": "A useful shortcut is to express the right-hand number of the scale in metres: 150 ÷ 100 = 1.5; 250 ÷ 100 = 2.5; 500 ÷ 100 = 5. Each centimetre on the plan then stands for that many metres.",
+          "expanded_say": "Often we want our answer in metres rather than hundreds of centimetres. At one to one hundred and fifty, divide one hundred and fifty by one hundred for one and a half metres per centimetre. At one to two hundred and fifty, we get two and a half metres; at one to five hundred, five metres. The bar shows that equal sections of the plan represent equal actual distances. With one to two hundred and fifty, one centimetre stands for two and a half metres, and two centimetres for five metres. Once we have converted the rate to metres, do not divide the final answer by one hundred again.",
+          "task_ids": [],
+          "qa": [
+            {
+              "question": "At 1 : 500, how many metres does half a centimetre represent?",
+              "expected": "2.5 m."
+            }
+          ]
+        },
+        {
+          "slide_ids": [
+            "S5"
+          ],
+          "cue": "Follow the two calculation methods side by side.",
+          "on_screen": "A path measures 2.4 cm on a 1 : 250 plan. First, 250 ÷ 100 = 2.5 m per cm. Then 2.4 × 2.5 = 6 m. Alternatively, 2.4 × 250 = 600 cm = 6 m.",
+          "say": "The path measures 2.4 cm on the plan. At 1 : 250, each centimetre stands for 2.5 m. Multiply 2.4 by 2.5 to get 6 m. Alternatively, calculate 2.4 × 250 = 600 cm, then convert to 6 m.",
+          "expanded_say": "Here the line is two point four centimetres long. Each full centimetre represents two and a half metres. Two whole centimetres account for five metres, and the remaining four tenths of a centimetre adds another metre. Altogether that is six metres. This explains why we multiply rather than divide. Another valid method is to multiply the plan length straight by the scale factor of two hundred and fifty, but the result is then six hundred centimetres. Convert it to metres at the end. Both methods give the same distance. Use whichever one makes it easier to track the units.",
+          "task_ids": [],
+          "qa": [
+            {
+              "question": "If the plan length is doubled, what happens to the actual length?",
+              "expected": "It doubles too, as long as the scale stays the same."
+            }
+          ]
+        },
+        {
+          "slide_ids": [
+            "S6"
+          ],
+          "cue": "Trace both segments of the route in order.",
+          "on_screen": "Route: gate to lamppost to tap, 4 cm + 2 cm on a 1 : 150 plan. Total 6 cm; 6 × 1.5 = 9 m. The actual segments are 6 m and 3 m.",
+          "say": "The route has two segments: 4 cm and 2 cm. Together they measure 6 cm on the plan. At 1 : 150, the actual route is 6 × 1.5 = 9 m. The straight line between the endpoints is not the length of this route.",
+          "expanded_say": "To get from the gate to the tap, a person first walks to the lamppost and then turns. The route has two segments of four and two centimetres on the plan. Add the lengths instead of drawing a straight line between the endpoints. Because both segments are on the same plan, we can convert their combined six centimetres in one calculation to get nine metres. Check separately: the first represents six metres and the second three. Multiplication by a common scale factor works for either segment or their sum. For segments on plans with different scales, we would convert each separately first.",
+          "task_ids": [],
+          "qa": [
+            {
+              "question": "Can we replace this route with a straight line from the gate to the tap?",
+              "expected": "No. That would measure a different segment."
+            }
+          ]
+        },
+        {
+          "slide_ids": [
+            "S7"
+          ],
+          "cue": "Compare the incorrect and correct labels, then point to the quick check.",
+          "on_screen": "3 cm at 1 : 400: 3 × 400 = 1200 cm, not 1200 m. Correct answer: 12 m. Quick check: 1 cm represents 4 m.",
+          "say": "The calculation “3 × 400 = 1200 m” uses the wrong unit. Multiplying by the scale factor gives centimetres. The correct result is 1200 cm, or 12 m. Check that 1 cm represents 4 m, so 3 cm represents 12 m.",
+          "expanded_say": "The incorrect label says that three centimetres of plan length represents twelve hundred metres. Three times four hundred really is twelve hundred: the problem is the unit. We multiplied a length in centimetres by a scale factor with no unit, so our result is still in centimetres. Twelve hundred centimetres is twelve metres, not twelve hundred metres. To spot this mistake, return to the meaning of one centimetre on the plan: four hundred centimetres is four metres. Three lengths of four metres cannot suddenly turn into a kilometre-long walk. Writing the unit at each step prevents this error.",
+          "task_ids": [],
+          "qa": [
+            {
+              "question": "How can we keep the correct number 1200 but fix the unit?",
+              "expected": "Write cm and then convert to 12 m."
+            }
+          ]
+        },
+        {
+          "slide_ids": [
+            "S8"
+          ],
+          "cue": "Point to the four complete groups and the final half group.",
+          "on_screen": "A shelter is 9 m long. At 1 : 200, 1 cm represents 2 m. Four full groups of 2 m and one remaining metre give 4.5 cm on paper.",
+          "say": "We now know the shelter is 9 m long. One centimetre on paper represents 2 m. Nine metres contains four full groups of two metres and half of another group: 9 ÷ 2 = 4.5 cm.",
+          "expanded_say": "Now we know the actual length but we have not drawn the line yet. Every two metres of shelter needs one centimetre of paper. Break nine metres into four groups of two metres, making eight metres, with one metre left over. That remaining metre takes up half a centimetre. Altogether the line is four and a half centimetres long. When going from plan to reality, we know the number of centimetres of drawing and want the actual total. Here we know the actual total and want the number of centimetre groups. That is why we divide.",
+          "task_ids": [],
+          "qa": [
+            {
+              "question": "How many centimetres would a 10 m shelter occupy at 1 : 200?",
+              "expected": "5 cm."
+            }
+          ]
+        },
+        {
+          "slide_ids": [
+            "S9"
+          ],
+          "cue": "Follow the two arrows of the inverse check.",
+          "on_screen": "A greenhouse is 7.5 m long; the scale is 1 : 250. 7.5 ÷ 2.5 = 3 cm. Check: 3 × 2.5 = 7.5 m. Multiplying 7.5 by 2.5 does not give the plan length.",
+          "say": "For a greenhouse measuring 7.5 m at 1 : 250, calculate 7.5 ÷ 2.5 = 3 cm. Convert back: 3 × 2.5 = 7.5 m. Multiplying 7.5 by 2.5 in the original problem would not answer the question.",
+          "expanded_say": "At one to two hundred and fifty, a centimetre represents two and a half metres. A greenhouse seven and a half metres long contains three such groups, so we draw three centimetres. To check, convert those three centimetres back to an actual distance: three times two and a half is seven and a half metres. This check is useful when the decimal arithmetic is less straightforward. If we had multiplied seven and a half by two and a half instead of dividing, converting back would not return the correct length. The drawing must represent the dimension we started with.",
+          "task_ids": [],
+          "qa": [
+            {
+              "question": "Should the check return 3 cm or 7.5 m?",
+              "expected": "The original actual length of 7.5 m."
+            }
+          ]
+        },
+        {
+          "slide_ids": [
+            "S10"
+          ],
+          "cue": "Compare both labelled sides of each rectangle.",
+          "on_screen": "An 8 × 3 m pavilion: 8 × 3 cm at 1 : 100; 4 × 1.5 cm at 1 : 200. Use the same scale for length and width.",
+          "say": "An 8 m by 3 m pavilion occupies 8 cm by 3 cm at 1 : 100. At 1 : 200, it occupies 4 cm by 1.5 cm. The proportions stay the same because we reduce both dimensions, not just the length.",
+          "expanded_say": "A building plan needs to represent the whole shape, not just a single length. At one to one hundred, a centimetre represents a metre, so our pavilion measures eight centimetres by three centimetres on paper. At one to two hundred, a centimetre represents two metres, so divide both dimensions by two. We get four centimetres and one and a half centimetres. Each dimension has been halved, preserving the proportions of the rectangle. Changing just one side would distort the shape. Apply the same scale to every corresponding linear dimension.",
+          "task_ids": [],
+          "qa": [
+            {
+              "question": "Why can we not leave the width as 3 cm at 1 : 200?",
+              "expected": "It would represent 6 m, but the actual pavilion is only 3 m wide."
+            }
+          ]
+        },
+        {
+          "slide_ids": [
+            "S11"
+          ],
+          "cue": "Point to the two labelled lengths and the calculation.",
+          "on_screen": "A 4 cm line represents 18 m. Convert 18 m to 1800 cm; 1800 ÷ 4 = 450. The scale is 1 : 450.",
+          "say": "If the scale label is missing, convert both lengths to the same units and divide actual length by plan length. 18 m = 1800 cm; 1800 ÷ 4 = 450; the scale is 1 : 450.",
+          "expanded_say": "Imagine that the scale label on a sketch has been rubbed out, but a four-centimetre line represents eighteen metres. We need the number of actual centimetres corresponding to one centimetre on paper. Convert eighteen metres to eighteen hundred centimetres, then divide by four: four hundred and fifty. Check one to four hundred and fifty: four centimetres of plan length represents eighteen hundred actual centimetres. This division compares two corresponding lengths, actual and plan, rather than using a given conversion rate. We are finding the number on the right of the scale, not a length to draw.",
+          "task_ids": [],
+          "qa": [
+            {
+              "question": "Why is 18 ÷ 4 = 4.5 not yet the scale factor?",
+              "expected": "4.5 is metres per centimetre; the factor is 450."
+            }
+          ]
+        },
+        {
+          "slide_ids": [
+            "S12"
+          ],
+          "cue": "Compare all three lines and point out each halving.",
+          "on_screen": "The same 12 m length measures 12 cm at 1 : 100, 6 cm at 1 : 200, and 3 cm at 1 : 400. The scale 1 : 100 produces a larger drawing than 1 : 400.",
+          "say": "For a fixed actual length of 12 m, the plan lengths are 12, 6 and 3 cm at 1 : 100, 1 : 200 and 1 : 400. A larger denominator means that each centimetre represents more metres, so the drawing is smaller.",
+          "expanded_say": "Compare three drawings of a twelve-metre strip. If each centimetre represents a metre, we need twelve centimetres of paper. If each represents two metres, we need six, and if each represents four metres, we need three. Increasing the right-hand number does not make the drawing bigger. Instead, every centimetre represents more actual distance, so less paper is needed. A larger scale means a larger drawing of the same object: one to one hundred is larger in scale than one to four hundred. Compare the ratios as fractions rather than looking at the numbers one hundred and four hundred on their own.",
+          "task_ids": [],
+          "qa": [
+            {
+              "question": "Which of the three scales gives the shortest line?",
+              "expected": "1 : 400."
+            }
+          ]
+        },
+        {
+          "slide_ids": [
+            "S13"
+          ],
+          "cue": "Point to the available boundary and the overhanging side of the first drawing.",
+          "on_screen": "A 16 × 12 m plot; available space 7 × 6 cm. At 1 : 200, the plan is 8 × 6 cm and does not fit. At 1 : 250, it is 6.4 × 4.8 cm and fits.",
+          "say": "The space is 7 cm long and 6 cm wide. At 1 : 200, a 16 × 12 m plot takes up 8 × 6 cm: its length does not fit. At 1 : 250, we get 6.4 × 4.8 cm, so both sides fit. An exact match is allowed because margins have already been accounted for.",
+          "expanded_say": "The space available for our rectangular plot is seven centimetres long and six centimetres wide; we will not rotate the drawing. At one to two hundred, sixteen metres takes up eight centimetres and twelve metres takes up six centimetres. The width fits exactly but the length goes beyond the edge. The whole plan therefore does not fit. Try one to two hundred and fifty: each centimetre represents two and a half metres. Divide both actual dimensions for six point four centimetres and four point eight centimetres. Neither exceeds the available space, so this plan fits. Checking one side is not enough, nor can we compare metres directly with centimetres.",
+          "task_ids": [],
+          "qa": [
+            {
+              "question": "Can we use all of the available width if margins are already allowed for?",
+              "expected": "Yes. The length is the only problem with the first plan."
+            }
+          ]
+        },
+        {
+          "slide_ids": [
+            "S14"
+          ],
+          "cue": "Compare the labels and calculations in all three rows.",
+          "on_screen": "Plan length of 2 cm at 1 : 300: actual length is 6 m. 6 m at 1 : 300: plan length is 2 cm. 2 cm on the plan and 6 m in real life: 600 ÷ 2 = 300, so the scale is 1 : 300.",
+          "say": "Identify what the question asks for before calculating. For actual metres, multiply the plan length in centimetres by metres per centimetre. For the length on paper, divide the actual length in metres by that rate. To recover the scale, use both lengths in centimetres: 600 ÷ 2 = 300.",
+          "expanded_say": "Bring the questions together: two centimetres on the plan, six metres in real life, and a scale of one to three hundred. From plan length and scale, two lots of three metres give six metres. From actual length and scale, find how many groups of three metres make six metres: two centimetres. If both lengths are known but the scale is missing, convert six metres to six hundred centimetres and divide by two. The scale factor is three hundred. Choosing a method depends on what is unknown. Finally, check what the answer represents: actual metres, centimetres on paper, or a numerical scale with no unit.",
+          "task_ids": [],
+          "qa": [
+            {
+              "question": "Why should the last answer be 1 : 300 rather than 300 m?",
+              "expected": "It is a ratio of matching units, not a length."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PRACTICE",
+      "title": "Individual practice and checking",
+      "kind": "practice",
+      "minutes": 17,
+      "duration_estimate": [
+        15,
+        18
+      ],
+      "estimate_basis": "Five compact problems; allow 13–14 minutes for individual work and 3–4 minutes to review errors on two selected problems.",
+      "slide_ids": [],
+      "task_ids": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5"
+      ],
+      "steps": [
+        {
+          "cue": "From scale reading to route length",
+          "say": "Ask pupils to complete Tasks 1 and 2. When checking, ask why 0.8 m must not become 80 m, and compare the two routes.",
+          "slide_ids": [],
+          "task_ids": [
+            "T1",
+            "T2"
+          ]
+        },
+        {
+          "cue": "Two dimensions and a missing scale",
+          "say": "In Tasks 3, 4 and 5, pay attention to units, the number on the right of the scale, and both dimensions of the available space. Review Tasks 4 and 5: why one plan does not fit and why a plan exactly 7 cm long does fit.",
+          "slide_ids": [],
+          "task_ids": [
+            "T3",
+            "T4",
+            "T5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CHECK",
+      "title": "Short assessment",
+      "kind": "assessment",
+      "minutes": 9,
+      "duration_estimate": [
+        8,
+        9
+      ],
+      "estimate_basis": "One minute to hand out the sheet, seven minutes for four short answers, and one minute to collect the sheet and hand out homework.",
+      "slide_ids": [],
+      "task_ids": [],
+      "steps": [
+        {
+          "cue": "Give each pupil one test sheet",
+          "say": "Allow seven minutes for four short individual answers. Collect the sheets before discussing solutions. Hand out the homework.",
+          "slide_ids": [],
+          "task_ids": []
+        }
+      ],
+      "work_minutes": 7,
+      "setup_minutes": 1,
+      "collect_minutes": 1
+    }
+  ],
+  "narration_pacing": {
+    "assumed_wpm": [
+      115,
+      145
+    ],
+    "additional_minutes": [
+      7,
+      9.5
+    ],
+    "basis": "Short responses across 14 slides (about 3–4 minutes in total; select key questions if needed), writing down rules (3–4 minutes), and pointing to scale bars and drawing boundaries (1–1.5 minutes)."
+  },
+  "timing_status": "author_estimate_not_classroom_tested",
+  "pacing_notes": "The 44-minute lesson duration is an estimate, not a classroom measurement. Reserve work is outside the main route.",
+  "tasks": [
+    {
+      "id": "T1",
+      "title": "Read the scale labels",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Fill in the last column in metres."
+        },
+        {
+          "kind": "table",
+          "header": [
+            "Scale",
+            "Plan length",
+            "Actual length"
+          ],
+          "rows": [
+            [
+              "1 : 350",
+              "1 cm",
+              ""
+            ],
+            [
+              "1 : 80",
+              "1 cm",
+              ""
+            ],
+            [
+              "1 : 600",
+              "2 cm",
+              ""
+            ]
+          ],
+          "widths": [
+            1,
+            1,
+            1.3
+          ],
+          "row_min_heights": [
+            26,
+            29,
+            29,
+            29
+          ]
+        },
+        {
+          "kind": "response",
+          "label": "Explain the conversion for one row:",
+          "lines": 1
+        }
+      ],
+      "answer": "3.5 m; 0.8 m; 12 m. For example, 80 cm = 0.8 m.",
+      "criterion": "Three correct lengths with units and one valid conversion.",
+      "outcome_ids": [
+        "O1",
+        "O2"
+      ],
+      "method_ids": [
+        "M1",
+        "M2"
+      ],
+      "difficulty": "basic",
+      "difficulty_reason": "Reading the denominator and applying the general method.",
+      "role": "core",
+      "teaching_reference": {
+        "slide_ids": [
+          "S2",
+          "S4",
+          "S5"
+        ],
+        "label": "units and direct conversion"
+      }
+    },
+    {
+      "id": "T2",
+      "title": "Two entrances to the greenhouse",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "On a 1 : 400 plan, the path from the west entrance to the fountain has two segments measuring 2.5 cm and 1.5 cm. From the south entrance, a single 3.5 cm path leads to the same fountain. Which path is shorter and by how many metres?"
+        },
+        {
+          "kind": "response",
+          "label": "Working and answer:",
+          "lines": 4
+        }
+      ],
+      "answer": "West: (2.5 + 1.5) × 4 = 16 m. South: 3.5 × 4 = 14 m. The southern path is 2 m shorter.",
+      "criterion": "Also accept finding the difference of 0.5 cm and converting to 2 m. Both the entrance and the difference in metres are needed.",
+      "outcome_ids": [
+        "O2"
+      ],
+      "method_ids": [
+        "M1",
+        "M2"
+      ],
+      "difficulty": "advanced",
+      "difficulty_reason": "Adding segments and comparing two routes.",
+      "role": "core",
+      "teaching_reference": {
+        "slide_ids": [
+          "S5",
+          "S6"
+        ],
+        "label": "route length"
+      }
+    },
+    {
+      "id": "T3",
+      "title": "Drawing an exhibition hall",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "A rectangular exhibition hall is 14 m long and 9 m wide. Use a scale of 1 : 200. What are both dimensions of the rectangle on the plan, in centimetres? Check one of your conversions using the inverse operation."
+        },
+        {
+          "kind": "response",
+          "label": "Working and answer:",
+          "lines": 4
+        }
+      ],
+      "answer": "14 ÷ 2 = 7 cm; 9 ÷ 2 = 4.5 cm. Check: 7 × 2 = 14 m or 4.5 × 2 = 9 m.",
+      "criterion": "Both dimensions are correct and have units; one has been checked using the inverse operation.",
+      "outcome_ids": [
+        "O3"
+      ],
+      "method_ids": [
+        "M1",
+        "M3"
+      ],
+      "difficulty": "basic",
+      "difficulty_reason": "Applying the reverse conversion to both dimensions.",
+      "role": "core",
+      "teaching_reference": {
+        "slide_ids": [
+          "S8",
+          "S9",
+          "S10"
+        ],
+        "label": "reverse conversion of both sides"
+      }
+    },
+    {
+      "id": "T4",
+      "title": "The missing scale label",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "On a sketch of a playground, a 3 cm segment represents 9 m. Work out the scale in the form 1 : n. How many metres does a 2.5 cm segment on the same plan represent?"
+        },
+        {
+          "kind": "response",
+          "label": "Working and answer:",
+          "lines": 3
+        }
+      ],
+      "answer": "9 m = 900 cm; 900 ÷ 3 = 300. Scale 1 : 300. A 2.5 cm segment represents 2.5 × 3 = 7.5 m.",
+      "criterion": "The scale 1 : 300 is found using matching units and applied correctly to the new length.",
+      "outcome_ids": [
+        "O4",
+        "O2"
+      ],
+      "method_ids": [
+        "M1",
+        "M2",
+        "M4"
+      ],
+      "difficulty": "advanced",
+      "difficulty_reason": "Working out an unknown scale and then using it.",
+      "role": "core",
+      "teaching_reference": {
+        "slide_ids": [
+          "S11",
+          "S5",
+          "S14"
+        ],
+        "label": "recover the scale"
+      }
+    },
+    {
+      "id": "T5",
+      "title": "Space for a sports court",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "A sports court measures 21 m × 12 m. The usable space on the sheet is 7 cm long and 5 cm wide, with margins already allowed for; do not rotate the plan. Compare the scales 1 : 200, 1 : 300 and 1 : 600. Which drawings fit? Which of those drawings is largest?"
+        },
+        {
+          "kind": "response",
+          "label": "Working and answer:",
+          "lines": 6
+        }
+      ],
+      "answer": "At 1 : 200 the sides are 10.5 and 6 cm, so it does not fit. At 1 : 300 they are 7 and 4 cm, so it fits. At 1 : 600 they are 3.5 and 2 cm, so it fits. The largest of the suitable plans uses 1 : 300.",
+      "criterion": "Both dimensions have been calculated for all three scales; a length exactly at the boundary is accepted. Two suitable plans are identified and the larger is chosen.",
+      "outcome_ids": [
+        "O3",
+        "O5"
+      ],
+      "method_ids": [
+        "M3",
+        "M5"
+      ],
+      "difficulty": "high",
+      "difficulty_reason": "Checking two limits and independently choosing the best of several suitable options.",
+      "role": "core",
+      "teaching_reference": {
+        "slide_ids": [
+          "S10",
+          "S12",
+          "S13"
+        ],
+        "label": "dimensions and limits"
+      }
+    }
+  ],
+  "student_pages": [
+    [
+      "T1",
+      "T2"
+    ],
+    [
+      "T3",
+      "T4"
+    ],
+    [
+      "T5"
+    ]
+  ],
+  "task_pages": {
+    "T1": 1,
+    "T2": 1,
+    "T3": 2,
+    "T4": 2,
+    "T5": 3
+  },
+  "tests": {
+    "A": [
+      {
+        "kind": "open",
+        "stem": "On a 1 : 450 plan, a path measures 2 cm. What is its actual length in metres? Show your conversion.",
+        "answer": "9 m. One centimetre represents 4.5 m; 2 × 4.5 = 9 m.",
+        "rubric": [
+          "1 point for a correct conversion or expression using matching units",
+          "1 point for the length of 9 m with a unit"
+        ],
+        "points": 2,
+        "response_lines": 2,
+        "outcome_id": "O2",
+        "method_ids": [
+          "M1",
+          "M2"
+        ]
+      },
+      {
+        "kind": "open",
+        "stem": "A 2.4 m bench is shown at a scale of 1 : 40. How many centimetres long is the drawing? Show your working.",
+        "answer": "6 cm. 240 ÷ 40 = 6.",
+        "rubric": [
+          "1 point for 240 ÷ 40 or 2.4 ÷ 0.4",
+          "1 point for the answer 6 cm"
+        ],
+        "points": 2,
+        "response_lines": 2,
+        "outcome_id": "O3",
+        "method_ids": [
+          "M1",
+          "M3"
+        ]
+      },
+      {
+        "kind": "open",
+        "stem": "An actual length of 16 m is shown on paper by an 8 cm segment. Find the scale.",
+        "answer": "16 m = 1600 cm; 1600 ÷ 8 = 200. Scale 1 : 200.",
+        "rubric": [
+          "1 point for the conversion and calculation",
+          "1 point for writing 1 : 200"
+        ],
+        "points": 2,
+        "response_lines": 2,
+        "outcome_id": "O4",
+        "method_ids": [
+          "M1",
+          "M4"
+        ]
+      },
+      {
+        "kind": "open",
+        "stem": "A line must represent 15 m and be no longer than 4 cm. Which scale fits, 1 : 300 or 1 : 500? Explain your choice.",
+        "answer": "At 1 : 300, the line is 5 cm. At 1 : 500, it is 3 cm. Only 1 : 500 fits.",
+        "rubric": [
+          "1 point for both plan lengths",
+          "1 point for choosing the correct scale by comparing with the 4 cm limit"
+        ],
+        "points": 2,
+        "response_lines": 3,
+        "outcome_id": "O5",
+        "method_ids": [
+          "M3",
+          "M5"
+        ]
+      }
+    ]
+  },
+  "test_minutes": 7,
+  "test_max_points": 8,
+  "grading_notes": "Award method marks and answer marks separately according to the criteria. Accept valid equivalent calculations in centimetres.",
+  "assessment_notes": "Distinguish between errors with units, choosing an operation, and comparing scales. Reading a scale is also checked in the rows of Workbook Task 1; the remaining learning outcomes are covered by the four test questions.",
+  "homework": {
+    "tasks": [
+      {
+        "id": "H1",
+        "title": "Check the model label",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A 10 cm model bridge has the label 1 : 250. The actual bridge is 20 m long. Explain why the label is wrong. Correct the scale and find the model’s width if the actual bridge is 6 m wide."
+          },
+          {
+            "kind": "response",
+            "label": "Working and answer:",
+            "lines": 5
+          }
+        ],
+        "answer": "10 × 2.5 = 25 m, not 20 m. 20 m = 2000 cm; 2000 ÷ 10 = 200, so the scale is 1 : 200. Width: 6 ÷ 2 = 3 cm.",
+        "criterion": "The incorrect label is disproved using a calculation, the correct scale 1 : 200 is found, and the width of 3 cm is calculated.",
+        "outcome_ids": [
+          "O2",
+          "O3",
+          "O4"
+        ],
+        "method_ids": [
+          "M1",
+          "M2",
+          "M3",
+          "M4"
+        ],
+        "distinct_from_classwork": "Pupils test and correct an explicitly incorrect label before calculating a width; in the workbook, the scale was unknown from the start."
+      }
+    ],
+    "intro": "Check whether the scale label is consistent with the actual dimensions. Show your reasoning.",
+    "minutes_estimate": [
+      5,
+      8
+    ]
+  },
+  "reserve": [
+    {
+      "id": "R1",
+      "title": "Which plan is wrong?",
+      "minutes": [
+        3,
+        5
+      ],
+      "difficulty": "advanced",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "The same avenue has two different plan labels: “8 cm, 1 : 150” and “3 cm, 1 : 300”. The first plan is correct. Explain why the second cannot be correct. What plan length should the second have if its scale stays the same?"
+        },
+        {
+          "kind": "response",
+          "label": "Working and answer:",
+          "lines": 5
+        }
+      ],
+      "answer": "8 × 1.5 = 12 m. The second plan gives 3 × 3 = 9 m, so it is wrong. Correct the plan length: 12 ÷ 3 = 4 cm.",
+      "criterion": "The two actual lengths are compared, and the plan length is corrected without changing the scale.",
+      "method_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Numerical scale",
+      "definition": "The ratio of a length on a plan to its corresponding actual length, expressed in the same units.",
+      "example": "1 : 300 means 1 cm on the plan represents 300 cm in real life."
+    },
+    {
+      "term": "Actual length",
+      "definition": "The length of the real object or route, rather than its drawing.",
+      "example": "A path that is 10 m long takes up 5 cm on paper at 1 : 200."
+    },
+    {
+      "term": "Plan length",
+      "definition": "A linear dimension of the drawing when using a chosen scale.",
+      "example": "At 1 : 200, an actual length of 12 m is represented by a 6 cm segment."
+    }
+  ],
+  "locale": "en"
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="en-US" data-pptx-page-role="content" font-family="Arial">
+  <rect id="paper" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FBF8F1" />
+  <g id="folio" data-pptx-bounds="40 15 1195 80">
+    <text x="64" y="57" font-size="25" font-weight="700" fill="#126C66">PLAN SCALE</text>
+    <text x="350" y="57" font-size="24" font-weight="400" fill="#46615F">07   COMMON ERROR</text>
+    <text x="1103" y="57" font-size="23" font-weight="400" fill="#46615F">07 / 14</text>
+    <line x1="64" y1="84" x2="1216" y2="84" stroke="#B4C4BB" stroke-width="2" />
+  </g>
+  <g id="headline" data-pptx-bounds="40 95 1200 87">
+    <text x="64" y="163" font-size="49" font-weight="700" fill="#172F33">Mind the units</text>
+  </g>
+  <g id="main-diagram" data-pptx-bounds="40 183 1200 407">
+    <text x="64" y="232" font-size="36" font-weight="700" fill="#126C66">Path: 3 cm on a 1 : 400 plan</text>
+    <text x="74" y="303" font-size="28" font-weight="700" fill="#AA4934">INCORRECT</text>
+    <text x="668" y="303" font-size="28" font-weight="700" fill="#126C66">CORRECT</text>
+    <rect x="70" y="326" width="534" height="166" fill="#F1E2CC" />
+    <rect x="666" y="326" width="534" height="166" fill="#DDEDE6" />
+    <text x="96" y="394" font-size="42" font-weight="700" fill="#AA4934">3 × 400 = 1200 m</text>
+    <text x="96" y="451" font-size="28" font-weight="400" fill="#46615F">Wrong unit.</text>
+    <text x="692" y="390" font-size="40" font-weight="700" fill="#172F33">3 × 400 = 1200 cm</text>
+    <text x="692" y="456" font-size="40" font-weight="700" fill="#126C66">1200 cm = 12 m</text>
+    <text x="70" y="562" font-size="35" font-weight="700" fill="#172F33">Check: 1 cm represents 4 m, so 3 cm represents 12 m.</text>
+  </g>
+  <g id="takeaway" data-pptx-bounds="40 594 1200 101">
+    <line x1="64" y1="604" x2="1216" y2="604" stroke="#B4C4BB" stroke-width="2" />
+    <text x="64" y="665" font-size="30" font-weight="700" fill="#172F33">Multiplying by n gives centimetres first, not metres.</text>
+  </g>
+</svg>

@@ -1,6 +1,7 @@
 """Return a pinned official informatics level reference for grades9–11 only."""
 import argparse,hashlib,json,re,os
 from pathlib import Path
+from lesson_locale import locale
 DEFAULT_CATALOG=Path(os.environ.get('LESSON_PACK_CURRICULUM_CATALOG') or Path(__file__).resolve().parent.parent/'references/curriculum/catalog.json').expanduser()
 
 def require_catalog(path):
@@ -68,7 +69,7 @@ def validate_lesson_reference(L):
  subject=norm(L.get('subject',''));connected=subject in {'информатика','informatics','computer science'} and L.get('grade') in (9,10,11)
  try:version=tuple(int(x) for x in L.get('skill_version','0.0.0').split('.')[:3])
  except ValueError:version=(0,0,0)
- needs=connected and version>=(0,9,0) and L.get('source_plan',{}).get('mode','topic_only')=='topic_only'
+ needs=locale(L)=='ru' and connected and version>=(0,9,0) and L.get('source_plan',{}).get('mode','topic_only')=='topic_only'
  assert ref or not needs,'Topic-only informatics9–11 needs the connected curriculum level reference.'
  if not ref:return
  assert connected,'Do not substitute the connected reference for another subject or grade.'

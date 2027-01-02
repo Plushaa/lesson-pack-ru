@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="en-US" data-pptx-page-role="cover" font-family="Arial">
+  <rect id="paper" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FBF8F1" />
+  <g id="folio" data-pptx-bounds="40 15 1195 80">
+    <text x="64" y="57" font-size="25" font-weight="700" fill="#126C66">PLAN SCALE</text>
+    <text x="350" y="57" font-size="24" font-weight="400" fill="#46615F">01   THE DRAFTING PROBLEM</text>
+    <text x="1103" y="57" font-size="23" font-weight="400" fill="#46615F">01 / 14</text>
+    <line x1="64" y1="84" x2="1216" y2="84" stroke="#B4C4BB" stroke-width="2" />
+  </g>
+  <g id="headline" data-pptx-bounds="40 95 1200 87">
+    <text x="64" y="163" font-size="49" font-weight="700" fill="#172F33">One flower bed, two plans</text>
+  </g>
+  <g id="main-diagram" data-pptx-bounds="40 183 1200 407">
+    <text x="64" y="227" font-size="37" font-weight="700" fill="#126C66">Actual dimensions: 12 m × 4 m</text>
+    <text x="86" y="295" font-size="30" font-weight="700" fill="#172F33">Plan A</text>
+    <text x="745" y="295" font-size="30" font-weight="700" fill="#172F33">Plan B</text>
+    <rect x="86" y="320" width="450" height="150" fill="#DDEDE6" stroke="#126C66" stroke-width="3" />
+    <rect x="745" y="320" width="225" height="75" fill="#F1E2CC" stroke="#AA4934" stroke-width="3" />
+    <line x1="86" y1="497" x2="536" y2="497" stroke="#126C66" stroke-width="3" />
+    <line x1="86.0" y1="489" x2="86.0" y2="505" stroke="#126C66" stroke-width="3" />
+    <line x1="161.0" y1="489" x2="161.0" y2="505" stroke="#126C66" stroke-width="3" />
+    <line x1="236.0" y1="489" x2="236.0" y2="505" stroke="#126C66" stroke-width="3" />
+    <line x1="311.0" y1="489" x2="311.0" y2="505" stroke="#126C66" stroke-width="3" />
+    <line x1="386.0" y1="489" x2="386.0" y2="505" stroke="#126C66" stroke-width="3" />
+    <line x1="461.0" y1="489" x2="461.0" y2="505" stroke="#126C66" stroke-width="3" />
+    <line x1="536.0" y1="489" x2="536.0" y2="505" stroke="#126C66" stroke-width="3" />
+    <line x1="745" y1="423" x2="970" y2="423" stroke="#AA4934" stroke-width="3" />
+    <line x1="745.0" y1="415" x2="745.0" y2="431" stroke="#AA4934" stroke-width="3" />
+    <line x1="820.0" y1="415" x2="820.0" y2="431" stroke="#AA4934" stroke-width="3" />
+    <line x1="895.0" y1="415" x2="895.0" y2="431" stroke="#AA4934" stroke-width="3" />
+    <line x1="970.0" y1="415" x2="970.0" y2="431" stroke="#AA4934" stroke-width="3" />
+    <text x="85" y="552" font-size="32" font-weight="400" fill="#172F33">6 cm</text>
+    <text x="550" y="403" font-size="30" font-weight="400" fill="#172F33">2 cm</text>
+    <text x="745" y="482" font-size="32" font-weight="400" fill="#172F33">3 cm</text>
+    <text x="986" y="369" font-size="30" font-weight="400" fill="#172F33">1 cm</text>
+    <text x="745" y="549" font-size="24" font-weight="400" fill="#46615F">Schematic drawings.</text>
+  </g>
+  <g id="takeaway" data-pptx-bounds="40 594 1200 101">
+    <line x1="64" y1="604" x2="1216" y2="604" stroke="#B4C4BB" stroke-width="2" />
+    <text x="64" y="665" font-size="30" font-weight="700" fill="#172F33">Same object, different dimensions on paper, same shape.</text>
+  </g>
+</svg>

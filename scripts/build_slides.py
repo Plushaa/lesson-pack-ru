@@ -3,17 +3,22 @@ import argparse,subprocess,sys,os,shutil,tempfile,json
 from fit_native_text import fit
 from pathlib import Path
 from teacher_format import sync_teacher_notes
+from lesson_locale import locale,stem
 ROOT=Path(__file__).resolve().parents[1]
 def run(args,log,env=None):
  p=subprocess.run([str(x) for x in args],stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,env=env)
  log.write_text(p.stdout)
  if p.returncode:raise RuntimeError(f'Command failed ({p.returncode}); see {log}')
 def main():
- p=argparse.ArgumentParser();p.add_argument('--project',required=True);p.add_argument('--out',required=True);p.add_argument('--soffice');p.add_argument('--lesson');p.add_argument('--ppt-master', default=os.environ.get('PPT_MASTER_DIR') or (str(ROOT/'vendor/ppt-master') if (ROOT/'vendor/ppt-master/scripts/svg_to_pptx.py').is_file() else None));a=p.parse_args()
- project=Path(a.project).resolve();out=Path(a.out).resolve();val=project/'validation';val.mkdir(exist_ok=True)
- model=Path(a.lesson) if a.lesson else project.parent/'lesson.json'
- if model.is_file():sync_teacher_notes(json.loads(model.read_text()),project)
+ p=argparse.ArgumentParser();p.add_argument('--project',required=True);p.add_argument('--out');p.add_argument('--soffice');p.add_argument('--lesson');p.add_argument('--ppt-master', default=os.environ.get('PPT_MASTER_DIR') or (str(ROOT/'vendor/ppt-master') if (ROOT/'vendor/ppt-master/scripts/svg_to_pptx.py').is_file() else None));a=p.parse_args()
+ project=Path(a.project).resolve();model=Path(a.lesson).resolve() if a.lesson else project.parent/'lesson.json'
+ lesson=None
+ if model.is_file():
+  lesson=json.loads(model.read_text());locale(lesson);sync_teacher_notes(lesson,project)
  elif a.lesson:raise FileNotFoundError(model)
+ if not a.out and lesson is None:p.error('Set --out when no lesson model is provided.')
+ out=Path(a.out).resolve() if a.out else model.parent/(stem(lesson,'presentation')+'.pptx')
+ val=project/'validation';val.mkdir(exist_ok=True)
  if not a.ppt_master:
   p.error('Set PPT_MASTER_DIR or pass --ppt-master with the PPT Master checkout.')
  eng=Path(a.ppt_master).expanduser().resolve()/'scripts'

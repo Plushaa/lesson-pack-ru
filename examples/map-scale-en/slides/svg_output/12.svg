@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="en-US" data-pptx-page-role="content" font-family="Arial">
+  <rect id="paper" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FBF8F1" />
+  <g id="folio" data-pptx-bounds="40 15 1195 80">
+    <text x="64" y="57" font-size="25" font-weight="700" fill="#126C66">PLAN SCALE</text>
+    <text x="350" y="57" font-size="24" font-weight="400" fill="#46615F">12   COMPARING SCALES</text>
+    <text x="1103" y="57" font-size="23" font-weight="400" fill="#46615F">12 / 14</text>
+    <line x1="64" y1="84" x2="1216" y2="84" stroke="#B4C4BB" stroke-width="2" />
+  </g>
+  <g id="headline" data-pptx-bounds="40 95 1200 87">
+    <text x="64" y="163" font-size="49" font-weight="700" fill="#172F33">Larger denominator, shorter line</text>
+  </g>
+  <g id="main-diagram" data-pptx-bounds="40 183 1200 407">
+    <text x="65" y="232" font-size="36" font-weight="700" fill="#126C66">Same actual length: 12 m</text>
+    <text x="70" y="337" font-size="36" font-weight="700" fill="#172F33">1 : 100</text>
+    <rect x="300" y="302" width="650" height="41" fill="#126C66" />
+    <text x="965" y="335" font-size="31" font-weight="700" fill="#126C66">12 cm</text>
+    <text x="70" y="434" font-size="36" font-weight="700" fill="#172F33">1 : 200</text>
+    <rect x="300" y="399" width="325" height="41" fill="#172F33" />
+    <text x="640" y="432" font-size="31" font-weight="700" fill="#172F33">6 cm</text>
+    <text x="70" y="531" font-size="36" font-weight="700" fill="#172F33">1 : 400</text>
+    <rect x="300" y="496" width="162.5" height="41" fill="#AA4934" />
+    <text x="477.5" y="529" font-size="31" font-weight="700" fill="#AA4934">3 cm</text>
+  </g>
+  <g id="takeaway" data-pptx-bounds="40 594 1200 101">
+    <line x1="64" y1="604" x2="1216" y2="604" stroke="#B4C4BB" stroke-width="2" />
+    <text x="64" y="665" font-size="30" font-weight="700" fill="#172F33">A scale of 1 : 100 produces a larger drawing than 1 : 400.</text>
+  </g>
+</svg>

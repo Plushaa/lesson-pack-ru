@@ -1,6 +1,7 @@
 """Teacher outputs and narration measurements; semantic sufficiency needs review."""
 import math,re
 from pathlib import Path
+from lesson_locale import choose,locale
 
 def has_expanded_teacher(lesson):
  return isinstance(lesson.get('version'),int) and lesson['version']>=7
@@ -15,7 +16,7 @@ def theory_steps(lesson):
  return [step for phase in lesson['phases'] if phase.get('kind')=='theory' for step in phase['steps']]
 
 def validate_teacher_content(lesson):
- document_formats(lesson)
+ locale(lesson);document_formats(lesson)
  version=tuple(int(x) for x in re.findall(r"\d+",lesson.get("skill_version","0.0.0"))[:3])
  if version>=(0,13,0):assert has_expanded_teacher(lesson),"Skill0.13+ requires lesson schema7 or newer."
  if not has_expanded_teacher(lesson):return
@@ -53,8 +54,8 @@ def sync_teacher_notes(lesson,project):
   speech=[]
   for step in steps:
    speech.append(step['expanded_say'])
-   for qa in step.get('qa',[]):speech.extend(['Вопрос: '+qa['question'],'Возможный ответ: '+qa['expected']])
-  text='# '+slide['title']+'\n\nЧто рассказать\n\n'+'\n\n'.join(speech)+'\n\nЧто записать ученикам\n\n'
-  text+='\n'.join(slide['student_notes']) or 'Дополнительная запись не требуется.'
+   for qa in step.get('qa',[]):speech.extend([choose(lesson,'Вопрос: ','Question: ')+qa['question'],choose(lesson,'Возможный ответ: ','Possible answer: ')+qa['expected']])
+  text='# '+slide['title']+'\n\n'+choose(lesson,'Что рассказать','What to explain')+'\n\n'+'\n\n'.join(speech)+'\n\n'+choose(lesson,'Что записать ученикам','What students should write')+'\n\n'
+  text+='\n'.join(slide['student_notes']) or choose(lesson,'Дополнительная запись не требуется.','No additional notes are needed.')
   path=folder/(Path(slide['svg']).stem+'.md');path.write_text(text+'\n');written.append(str(path))
  return written

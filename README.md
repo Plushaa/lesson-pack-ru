@@ -1,30 +1,39 @@
 # Lesson Pack
 
-[Русская версия / Russian](README.ru.md) · [Example lesson (English guide)](examples/map-scale/README.en.md) · [Public releases](https://github.com/Plushaa/lesson-pack-ru/releases)
+[English lesson](examples/map-scale-en/README.md) · [Русский урок](examples/map-scale/README.md) · [Русская версия / Russian instructions](README.ru.md) · [Public releases](https://github.com/Plushaa/lesson-pack-ru/releases)
 
 <a name="что-делает"></a>
 
-A Codex skill for preparing lessons in **Russian**. A teacher supplies a topic, grade and duration. One lesson model feeds the editable PowerPoint, teacher notes, printable exercises, tests and answer key. Slides introduce the methods that students later practice. A validator catches structural mismatches; it does not judge teaching quality or replace checking the answers.
+A Codex skill for preparing lessons in **Russian or English**. A teacher supplies a topic, grade and duration. One lesson model feeds the editable PowerPoint, teacher notes, printable exercises, tests and answer key. Slides introduce the methods that students later practice. A validator catches structural mismatches; it does not judge teaching quality or replace checking the answers.
 
 ## Try a complete lesson
 
 **Grade 6 mathematics: map scale (44-minute plan).** A 14-slide sequence explains how to read a scale, convert between plan and real distances, handle units and select a suitable scale. Students then solve a worksheet and short test. The answer key and two teacher guides are separate.
 
-[Download the ready-to-use ZIP](https://github.com/Plushaa/lesson-pack-ru/releases/download/v0.1.1/map-scale-lesson.zip) · [English guide to the materials and build commands](examples/map-scale/README.en.md) · [Russian example](examples/map-scale/README.md)
+[English lesson and files (local preview)](examples/map-scale-en/README.md) · [Download the Russian ZIP (stable v0.1.1)](https://github.com/Plushaa/lesson-pack-ru/releases/download/v0.1.1/map-scale-lesson.zip) · [Russian example](examples/map-scale/README.md)
 
-![A worked example from the demonstration](examples/map-scale/preview.png)
+![Four slides from the English demonstration](examples/map-scale-en/preview.png)
 
 The presentation is editable and both the PDFs and source files can be viewed without a Codex account. This is an original teaching demonstration, not a classroom efficacy study.
 
-## Language support
+## Language profiles (bilingual release preview)
 
-The repository has English and Russian documentation. The verified skill and generated student/teacher materials are currently **Russian-language**. The model accepts free-text content, but built-in document headings, teacher notes, some number-format conventions, commands for the agent, and optional curriculum profiles are Russian-oriented. A complete English lesson generator is not included or claimed. Non-Russian speakers can inspect, reproduce, adapt and contribute to the engine using the English guide; English teaching-output localization is a possible future contribution.
+Choose the teaching language independently of country, topic and grade:
+
+* **English:** set `"locale": "en"` for English headings, assessment labels, teacher notes, optional games, printable and archive names. The [full English map-scale lesson](examples/map-scale-en/README.md) contains the same 14-slide, 44-minute teaching route and mathematics as the Russian example.
+* **Russian:** set `"locale": "ru"` or omit the field. The established Russian filenames, instructions, rendering and curriculum behavior are retained. The [Russian example](examples/map-scale/README.md) is unchanged.
+
+Author the lesson in the selected language. The renderer localizes fixed interface text and filenames; it does not automatically translate your free-text content. English does not imply British, American or any other national curriculum. Explicitly supply the relevant source if alignment is required. See [language profiles and output names](references/language-profiles.md).
+
+**Try from the bilingual preview checkout:** in Codex, request `Use $lesson-pack-ru. Prepare a complete lesson in English about map scale for Grade 6, 44 minutes. Use locale en.` For Russian, explicitly choose locale ru. The same skill entry point supports both profiles.
+
+This feature is being prepared for v0.2.0. The previously released v0.1.1 remains available below as a stable Russian-language version.
 
 <a name="запуск-в-codex"></a>
 
 ## Install
 
-In a new working directory (not over an existing installation):
+For the existing bilingual preview checkout, use the commands from **python3.12** onward. The public v0.1.1 install below still provides the stable Russian release until the bilingual preview is published. In a new working directory (not over an existing installation):
 
 ```sh
 mkdir -p .agents/skills
@@ -63,7 +72,7 @@ export PPT_MASTER_DIR="$(cd ../ppt-master-v6.8.0/skills/ppt-master && pwd)"
 
 ## Version and contribution
 
-The enhanced public release is [v0.1.1](https://github.com/Plushaa/lesson-pack-ru/releases/tag/v0.1.1). The [first release v0.1.0](https://github.com/Plushaa/lesson-pack-ru/releases/tag/v0.1.0) remains archived. Both use skill 0.13.1 and teaching schema 7; this release updates the sample and documentation, not the teaching engine.
+The existing published release is [v0.1.1](https://github.com/Plushaa/lesson-pack-ru/releases/tag/v0.1.1). The [first release v0.1.0](https://github.com/Plushaa/lesson-pack-ru/releases/tag/v0.1.0) remains archived. Both use skill 0.13.1 and teaching schema 7. The local v0.2.0 candidate is a bilingual extension of that engine and keeps the schema and default locale backward-compatible.
 
 ## How to change a lesson
 

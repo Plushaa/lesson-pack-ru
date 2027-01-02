@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="en-US" data-pptx-page-role="ending" font-family="Arial">
+  <rect id="paper" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FBF8F1" />
+  <g id="folio" data-pptx-bounds="40 15 1195 80">
+    <text x="64" y="57" font-size="25" font-weight="700" fill="#126C66">PLAN SCALE</text>
+    <text x="350" y="57" font-size="24" font-weight="400" fill="#46615F">14   THREE METHODS</text>
+    <text x="1103" y="57" font-size="23" font-weight="400" fill="#46615F">14 / 14</text>
+    <line x1="64" y1="84" x2="1216" y2="84" stroke="#B4C4BB" stroke-width="2" />
+  </g>
+  <g id="headline" data-pptx-bounds="40 95 1200 87">
+    <text x="64" y="163" font-size="49" font-weight="700" fill="#172F33">Three questions, three methods</text>
+  </g>
+  <g id="main-diagram" data-pptx-bounds="40 183 1200 407">
+    <rect x="64" y="221" width="1150" height="98" fill="#DDEDE6" />
+    <text x="87" y="260" font-size="30" font-weight="700" fill="#172F33">Find actual length</text>
+    <text x="87" y="296" font-size="27" font-weight="400" fill="#46615F">2 cm · 1 : 300</text>
+    <text x="532" y="287" font-size="41" font-weight="700" fill="#172F33">2 × 3</text>
+    <text x="910" y="287" font-size="45" font-weight="700" fill="#126C66">6 m</text>
+    <rect x="64" y="341" width="1150" height="98" fill="#DDEDE6" />
+    <text x="87" y="380" font-size="30" font-weight="700" fill="#172F33">Find plan length</text>
+    <text x="87" y="416" font-size="27" font-weight="400" fill="#46615F">6 m · 1 : 300</text>
+    <text x="532" y="407" font-size="41" font-weight="700" fill="#172F33">6 ÷ 3</text>
+    <text x="910" y="407" font-size="45" font-weight="700" fill="#126C66">2 cm</text>
+    <rect x="64" y="461" width="1150" height="98" fill="#F1E2CC" />
+    <text x="87" y="500" font-size="30" font-weight="700" fill="#172F33">Find the scale</text>
+    <text x="87" y="536" font-size="27" font-weight="400" fill="#46615F">2 cm · 6 m</text>
+    <text x="532" y="527" font-size="41" font-weight="700" fill="#172F33">600 ÷ 2</text>
+    <text x="910" y="527" font-size="45" font-weight="700" fill="#AA4934">1 : 300</text>
+  </g>
+  <g id="takeaway" data-pptx-bounds="40 594 1200 101">
+    <line x1="64" y1="604" x2="1216" y2="604" stroke="#B4C4BB" stroke-width="2" />
+    <text x="64" y="665" font-size="30" font-weight="700" fill="#172F33">First identify the unknown, then check the unit of your answer.</text>
+  </g>
+</svg>

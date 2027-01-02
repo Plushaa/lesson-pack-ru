@@ -2,9 +2,12 @@
 import argparse,json,re
 from pathlib import Path,PurePosixPath
 from crossword import validate_crossword
+from lesson_locale import locale,variant_name
+from html.parser import HTMLParser
 from teacher_format import validate_teacher_content,narration_stats
 
 def validate(L,base,draft=False):
+ locale(L)
  if isinstance(L.get('version'),int) and L['version']>=5:assert L.get('lesson_flow')=='theory_then_workbook','New packs must use the theory-first structure.'
  tasks={t['id']:t for t in L['tasks']};slides={s['id']:s for s in L['slides']};outs={o['id'] for o in L['outcomes']}
  assert len(tasks)==len(L['tasks']) and len(slides)==len(L['slides'])
@@ -44,6 +47,7 @@ def validate(L,base,draft=False):
  for term in L.get('glossary',[]):assert term['term'].strip() and term['definition'].strip() and term['example'].strip() and term['definition']!=term['example']
  signatures=[]
  for letter,qs in L['tests'].items():
+  variant_name(L,letter)
   assert sum(q['points'] for q in qs)==L['test_max_points']
   signatures.append([(q['kind'],q['points'],q['outcome_id']) for q in qs])
   for q in qs:
@@ -154,6 +158,7 @@ def validate_series(models):
  first=models[0]['series'];assert len(models)==first['count']
  assert [m['series']['index'] for m in models]==list(range(1,first['count']+1))
  for m in models:
+  assert locale(m)==locale(models[0]),'Series parts need the same language profile.'
   for key in ['id','topic','count','minutes_per_lesson']:assert m['series'][key]==first[key]
   assert m['series'].get('title_mode','same_topic')==first.get('title_mode','same_topic')
  if first.get('title_mode')=='distinct_lessons':
@@ -178,7 +183,15 @@ def validate_games(L,base,draft=False):
   assert str(path) not in {'','.'} and not path.is_absolute() and '..' not in path.parts and '\\' not in str(path)
   assert path.suffix=='.html' and str(path) not in files,'Each game needs a unique relative HTML file.'
   files.add(str(path))
-  if not draft:assert (base/path).is_file(),'Declared lesson game is missing.'
+  if not draft:
+   html_file=base/path;assert html_file.is_file(),'Declared lesson game is missing.'
+   if locale(L)=='en':
+    class GameLanguage(HTMLParser):
+     language=None
+     def handle_starttag(self,tag,attrs):
+      if tag=='html':self.language=dict(attrs).get('lang')
+    parser=GameLanguage();parser.feed(html_file.read_text(encoding='utf-8'))
+    assert parser.language=='en','English lesson needs an English game shell.'
 if __name__=='__main__':
  p=argparse.ArgumentParser();g=p.add_mutually_exclusive_group(required=True);g.add_argument('--lesson');g.add_argument('--sequence',nargs='+');g.add_argument('--batch',nargs='+');p.add_argument('--base');p.add_argument('--draft',action='store_true');a=p.parse_args()
  paths=[Path(x) for x in (a.sequence or a.batch)] if (a.sequence or a.batch) else [Path(a.lesson)];models=[json.loads(x.read_text()) for x in paths]

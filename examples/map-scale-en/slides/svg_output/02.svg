@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="en-US" data-pptx-page-role="content" font-family="Arial">
+  <rect id="paper" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FBF8F1" />
+  <g id="folio" data-pptx-bounds="40 15 1195 80">
+    <text x="64" y="57" font-size="25" font-weight="700" fill="#126C66">PLAN SCALE</text>
+    <text x="350" y="57" font-size="24" font-weight="400" fill="#46615F">02   MATCHING UNITS</text>
+    <text x="1103" y="57" font-size="23" font-weight="400" fill="#46615F">02 / 14</text>
+    <line x1="64" y1="84" x2="1216" y2="84" stroke="#B4C4BB" stroke-width="2" />
+  </g>
+  <g id="headline" data-pptx-bounds="40 95 1200 87">
+    <text x="64" y="163" font-size="49" font-weight="700" fill="#172F33">Start with matching units</text>
+  </g>
+  <g id="main-diagram" data-pptx-bounds="40 183 1200 407">
+    <text x="64" y="243" font-size="33" font-weight="400" fill="#46615F">One length, two ways to write it</text>
+    <rect x="90" y="305" width="490" height="132" fill="#DDEDE6" />
+    <rect x="705" y="305" width="490" height="132" fill="#F1E2CC" />
+    <text x="138" y="390" font-size="64" font-weight="700" fill="#126C66">1 metre</text>
+    <text x="755" y="390" font-size="44" font-weight="700" fill="#AA4934">100 centimetres</text>
+    <line x1="585" y1="342" x2="695" y2="342" stroke="#126C66" stroke-width="3" />
+    <line x1="695" y1="342" x2="683.7183506641906" y2="348.4594417919686" stroke="#126C66" stroke-width="3" />
+    <line x1="695" y1="342" x2="683.7183506641906" y2="335.5405582080314" stroke="#126C66" stroke-width="3" />
+    <line x1="695" y1="402" x2="585" y2="402" stroke="#AA4934" stroke-width="3" />
+    <line x1="585" y1="402" x2="596.2816493358094" y2="395.5405582080314" stroke="#AA4934" stroke-width="3" />
+    <line x1="585" y1="402" x2="596.2816493358094" y2="408.4594417919686" stroke="#AA4934" stroke-width="3" />
+    <text x="600" y="330" font-size="25" font-weight="700" fill="#126C66">× 100</text>
+    <text x="615" y="447" font-size="25" font-weight="700" fill="#AA4934">÷ 100</text>
+    <text x="90" y="530" font-size="37" font-weight="700" fill="#172F33">2.5 m = 250 cm</text>
+    <text x="705" y="530" font-size="37" font-weight="700" fill="#172F33">350 cm = 3.5 m</text>
+  </g>
+  <g id="takeaway" data-pptx-bounds="40 594 1200 101">
+    <line x1="64" y1="604" x2="1216" y2="604" stroke="#B4C4BB" stroke-width="2" />
+    <text x="64" y="665" font-size="30" font-weight="700" fill="#172F33">One metre equals 100 cm. Convert before comparing lengths.</text>
+  </g>
+</svg>

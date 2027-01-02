@@ -6,15 +6,18 @@ import argparse,hashlib,json
 from pathlib import Path,PurePosixPath
 from zipfile import ZipFile,ZIP_DEFLATED
 from validate_lesson import validate
+from lesson_locale import stem,locale
 from teacher_format import document_formats,has_expanded_teacher
 REQUIRED_CHECKS=('teaching_support','independent_practice','assessment','homework','reserve','teacher_navigation','scope_and_sources','pace_and_sequence','rendered_formats')
+def required_review_checks(model):
+ return REQUIRED_CHECKS+(('games',) if model.get('games') else ())+(('teacher_narrative',) if has_expanded_teacher(model) else ())+(('language_consistency',) if locale(model)=='en' else ())
 def digest(path):return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 def delivery_files(model,base,fonts=None):
  base=Path(base);fonts=Path(fonts) if fonts else Path(__file__).resolve().parent.parent/'assets/fonts'
- names=['Презентация.pptx','Презентация.pdf','Как_пользоваться_комплектом.txt']
- stems=['Конспект_преподавателя','Рабочая_тетрадь','Ответы_и_критерии','Домашнее_задание','Резервные_задания']+['Тест_вариант_'+str(letter) for letter in model['tests']]
- if has_expanded_teacher(model):stems.append('Развёрнутое_объяснение')
- names+=['Материалы/'+stem+'.'+extension for stem in stems for extension in document_formats(model)]
+ names=[stem(model,'presentation')+'.pptx',stem(model,'presentation')+'.pdf',stem(model,'guide')+'.txt']
+ document_stems=[stem(model,k) for k in ('teacher','workbook','answers','homework','reserve')]+[stem(model,'test',str(letter)) for letter in model['tests']]
+ if has_expanded_teacher(model):document_stems.append(stem(model,'expanded'))
+ names=[*names,*[stem(model,'materials')+'/'+document_stem+'.'+extension for document_stem in document_stems for extension in document_formats(model)]]
  files={name:base/name for name in names}
  for game in model.get('games',[]):
   path=PurePosixPath(game['file'])
@@ -22,7 +25,7 @@ def delivery_files(model,base,fonts=None):
   files[str(path)]=base/path
  if fonts.is_dir():
   for path in sorted(fonts.iterdir()):
-   if path.is_file() and path.suffix.lower() in ('.ttf','.otf','.txt'):files['Шрифты/'+path.name]=path
+   if path.is_file() and path.suffix.lower() in ('.ttf','.otf','.txt'):files[stem(model,'fonts')+'/'+path.name]=path
  missing=[str(path) for path in files.values() if not path.is_file()]
  if missing:raise ValueError('Missing lesson deliverables: '+', '.join(missing))
  return files
@@ -33,7 +36,7 @@ def verify_review(model_path,review,files):
  if review.get('file_sha256')!=expected:raise ValueError('Review is stale or incomplete: the current delivery files do not match it.')
  checks=review.get('checks',{})
  model=json.loads(Path(model_path).read_text())
- for key in REQUIRED_CHECKS+(('games',) if model.get('games') else ())+(('teacher_narrative',) if has_expanded_teacher(model) else ()):
+ for key in required_review_checks(model):
   check=checks.get(key,{})
   if check.get('status')!='pass' or not str(check.get('evidence','')).strip():raise ValueError('Missing or failed author review: '+key)
  return expected
