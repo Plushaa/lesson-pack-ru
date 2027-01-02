@@ -1,5 +1,9 @@
 # Changelog
 
+## Documentation: teacher feedback and development record
+
+Added a clear maintainer-attributed account of local teacher use and a simple public feedback template. See [teacher use, feedback instructions and recorded development changes](USER_FEEDBACK.md). The documentation separates reported adoption from the historical trial sequence; no teacher endorsements or independently verified adoption figures are claimed. This is a documentation update, not a new software release.
+
 ## v0.2.0 · Bilingual Russian and English lesson profiles
 
 * A strict RU/EN language profile selects built-in PDF/DOCX labels, teacher notes, file paths, test option labels, optional game interface and packaging.
@@ -24,7 +28,7 @@ This tag numbers the **public distribution**, not the teaching schema. The skill
 
 ### Before the first public tag
 
-These are development milestones reconstructed from dated local notes and snapshots, **not additional Git commits**. Most lesson trials were local dry runs, not evidence that a teacher adopted the toolkit.
+These are development milestones reconstructed from dated local notes and snapshots, **not additional Git commits**. Several documented trials were explicitly marked as not classroom trials. The numbered local trials reach Trial 13, separately from internal skill-version labels; these are not verified adoption metrics. The maintainer separately reports use by more than ten teachers known to him. See the [development record](USER_FEEDBACK.md#development-record) for details.
 
 | Date (2026) | What changed locally |
 | --- | --- |

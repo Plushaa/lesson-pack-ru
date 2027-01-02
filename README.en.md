@@ -31,6 +31,15 @@ Author the lesson in the selected language. The renderer localizes fixed interfa
 
 Both profiles are included in [v0.2.0](https://github.com/Plushaa/lesson-pack-ru/releases/tag/v0.2.0). Russian remains the default; previous models do not have to change.
 
+
+## Teacher use and feedback
+
+The maintainer reports that **more than ten teachers he knows use Lesson Pack locally to prepare lessons**, and that their feedback informed most improvements. This is the maintainer's account, not an independently verified user count or GitHub traffic figure.
+
+The local development record documents numbered lesson trials through Trial 13 and separate internal skill revisions. Improvements include clearer task instructions, teacher guidance tied to the slides, review-gated delivery and separate concise and expanded teaching scripts. Read [the development and feedback record](USER_FEEDBACK.md#development-record) for the documented changes.
+
+**Teachers: [share your experience](https://github.com/Plushaa/lesson-pack-ru/issues/new?template=teacher-feedback.md).** Open the link, sign in or create a GitHub account if needed, answer the short questions honestly, and select **Submit new issue**. Issues are public; do not include personal or school-identifying details. [Feedback instructions and a private alternative](USER_FEEDBACK.md).
+
 <a name="запуск-в-codex"></a>
 
 ## Install

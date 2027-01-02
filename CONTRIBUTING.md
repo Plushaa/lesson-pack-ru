@@ -2,6 +2,8 @@
 
 ## English
 
+Teachers do not need to understand the code to give feedback: [use the teacher feedback form](https://github.com/Plushaa/lesson-pack-ru/issues/new?template=teacher-feedback.md) or read [the short instructions](USER_FEEDBACK.md#how-to-leave-feedback).
+
 Found a wrong answer, unclear explanation or formatting problem? [Open an issue](https://github.com/Plushaa/lesson-pack-ru/issues/new/choose). Report the release, exact step, expected result and actual result. A slide or task number is more useful than a large archive. Use synthetic data, not student records, API keys, private messages, or textbook pages you cannot share.
 
 To contribute code or teaching content:
@@ -14,6 +16,8 @@ To contribute code or teaching content:
 Improvements to Russian and English materials, messages and international teaching examples are welcome. Both language profiles have native templates; test any additional locale instead of treating free-text support as complete localization.
 
 ## Русский
+
+Преподавателям не нужно разбираться в коде: [форма обратной связи](https://github.com/Plushaa/lesson-pack-ru/issues/new?template=teacher-feedback.md) и [пошаговая инструкция](USER_FEEDBACK.md#как-оставить-обратную-связь).
 
 Нашли ошибку в ответе, нечитаемый слайд или расхождение между тетрадью и ключом? [Откройте issue](https://github.com/Plushaa/lesson-pack-ru/issues/new/choose). Укажите версию, шаг воспроизведения, ожидаемый и фактический результат. Номер задания или слайда помогает больше, чем большой архив. Не прикладывайте личные данные учеников, приватную переписку и чужие учебники.
 
