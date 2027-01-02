@@ -1,6 +1,6 @@
 # Changelog
 
-## v0.2.0 (local release candidate; not published)
+## v0.2.0 · Bilingual Russian and English lesson profiles
 
 * A strict RU/EN language profile selects built-in PDF/DOCX labels, teacher notes, file paths, test option labels, optional game interface and packaging.
 * Added the complete English map-scale lesson beside the unchanged Russian demonstration. The working engine derives from 0.13.1; schema 7 and default Russian compatibility are retained.

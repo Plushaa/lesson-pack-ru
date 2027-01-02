@@ -11,13 +11,13 @@ To contribute code or teaching content:
 3. For lesson changes, independently solve the exercises and inspect the rendered student and teacher materials.
 4. Describe one reproducible improvement in the pull request.
 
-English documentation and localization proposals are welcome, including improved messages and international teaching examples. The current teaching templates are Russian; test any additional locale instead of calling free-text support complete localization.
+Improvements to Russian and English materials, messages and international teaching examples are welcome. Both language profiles have native templates; test any additional locale instead of treating free-text support as complete localization.
 
 ## Русский
 
 Нашли ошибку в ответе, нечитаемый слайд или расхождение между тетрадью и ключом? [Откройте issue](https://github.com/Plushaa/lesson-pack-ru/issues/new/choose). Укажите версию, шаг воспроизведения, ожидаемый и фактический результат. Номер задания или слайда помогает больше, чем большой архив. Не прикладывайте личные данные учеников, приватную переписку и чужие учебники.
 
-Создайте ветку от `main`, сохраните совместимость, выполните тесты. При изменении урока решите задания отдельно и просмотрите готовые материалы. В pull request опишите конкретное проверяемое улучшение. Помощь с качественным английским переводом шаблонов и дополнительными примерами приветствуется.
+Создайте ветку от `main`, сохраните совместимость, выполните тесты. При изменении урока решите задания отдельно и просмотрите готовые материалы. В pull request опишите конкретное проверяемое улучшение. Помощь с улучшением русских и английских шаблонов, а также с дополнительными примерами приветствуется.
 
 ## Tests / Проверки
 

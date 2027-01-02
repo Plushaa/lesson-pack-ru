@@ -1,5 +1,7 @@
 # Map scale: from centimetres to metres and back
 
+[Download the complete English lesson (ZIP)](https://github.com/Plushaa/lesson-pack-ru/releases/download/v0.2.0/map-scale-lesson-en.zip) · [Russian lesson](../map-scale/README.md) · [Project documentation](../../README.md)
+
 **Mathematics · Grade 6 · 44 minutes · no textbook or sign-up required.** This is a complete English-language lesson pack. Pupils learn to read numerical scales, convert lengths in both directions, recover a missing scale, and choose a drawing that fits the available space. All relevant dimensions are labelled; pupils do not need to measure the screen.
 
 ![Lesson slides showing a flower bed, a route, the reverse conversion and a choice of scale](preview.png)

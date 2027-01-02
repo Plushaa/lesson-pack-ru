@@ -1,4 +1,4 @@
 interface:
   display_name: "Lesson Pack / Комплект урока"
-  short_description: "Coordinated Russian or English lesson packs / Комплекты уроков RU/EN"
+  short_description: "Russian and English lesson packs / Комплекты уроков RU/EN"
   default_prompt: "Используй $lesson-pack-ru и создай полный комплект по теме с презентацией, конспектом, тетрадью и тестами."

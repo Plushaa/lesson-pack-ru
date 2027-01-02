@@ -1,6 +1,6 @@
 # What the license covers
 
-The [MIT license](LICENSE) covers Ilya Moskvin's original skill instructions, application code, game templates, documentation and original demonstration material in this repository. It does not replace third-party licenses. No textbook pages, external slide deck, student records, API credentials or private development logs are part of the demo.
+The [MIT license](LICENSE) covers Ilya Moskvin's original skill instructions, application code, game templates, documentation and original demonstration material, including its English adaptation, in this repository. It does not replace third-party licenses. No textbook pages, external slide deck, student records, API credentials or private development logs are part of the demo.
 
 | Component | Origin | License and redistribution |
 | --- | --- | --- |

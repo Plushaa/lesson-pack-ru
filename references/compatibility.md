@@ -1,5 +1,7 @@
 # Compatibility with the working skill
 
+The v0.2.0 bilingual release adds an optional English locale while retaining the default Russian profile. Both use the same schema; existing models without a locale remain Russian. The unchanged Russian demonstration and the new English demonstration were independently rebuilt and compared to their respective reference artifacts.
+
 This public distribution uses **skill 0.13.1 and teaching schema 7**. The first public distribution tag (`v0.1.0`) is not a downgrade of the teaching engine.
 
 * Document rendering, game generation, Boolean exercises, crossword layout, PowerPoint text fitting, OCR, local PDF reading, review-gated ZIP packaging, teacher notes and lesson validation use the working implementation.
